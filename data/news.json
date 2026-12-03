@@ -1,6 +1,17 @@
 [
   {
     "type": "article",
+    "title": "How do you build securely when AI is writing more of the code?",
+    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
+    "source": "GitHub Blog",
+    "published_at": "2026-12-02T18:30:34Z",
+    "description": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. \n The post  How do you build securely when AI is writing more of the code?  appeared",
+    "category": "AI",
+    "beginner_score": 10,
+    "rank_score": 100.0
+  },
+  {
+    "type": "article",
     "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
     "source": "GitHub Blog",
@@ -28,17 +39,6 @@
     "source": "GitHub Blog",
     "published_at": "2026-11-25T15:00:00Z",
     "description": "Learn how to assess a legacy application, choose a bounded modernization step, and reuse the method with a GitHub Copilot agent skill. \n The post  How to choose the next safe step in application modernization  appeared first on  The GitHub ",
-    "category": "AI",
-    "beginner_score": 10,
-    "rank_score": 100.0
-  },
-  {
-    "type": "article",
-    "title": "Build once, run on any agent: A practical guide to agent skills",
-    "url": "https://blog.github.com/ai-and-ml/github-copilot/build-once-run-on-any-agent-a-practical-guide-to-agent-skills",
-    "source": "GitHub Blog",
-    "published_at": "2026-11-12T22:54:52Z",
-    "description": "Agent skills capture repeatable engineering work in files teams can review and reuse, while tools, project context, and permissions remain specific to the host that runs them. \n The post  Build once, run on any agent: A practical guide to a",
     "category": "AI",
     "beginner_score": 10,
     "rank_score": 100.0
@@ -122,33 +122,11 @@
   },
   {
     "type": "article",
-    "title": "JavaScript ゼロ！body も空っぽ！CSS だけで作るリバーシゲーム",
-    "url": "https://zenn.dev/jigjp_engineer/articles/0e3b2336d9f95a",
-    "source": "Zenn",
-    "published_at": "2026-12-01T15:00:08Z",
-    "description": "こんにちは！jig.jp Engineers' Blog Advent Calendar 2026 の12/2の記事を担当します たくとです！ 今回はCSSだけを使ってリバーシを作ってみました。 本記事で紹介するページは、Mac・Windows・Androidの最新のChromium系ブラウザ（Chrome、Edge、Operaなど）で遊べます。正確にはChrome 157以降が必要です。 Safari、Firefoxでは現在動作しません。また、iPhoneではどのブラウザで",
-    "category": "Web",
-    "beginner_score": 8,
-    "rank_score": 80.0
-  },
-  {
-    "type": "article",
     "title": "マネジメントされる側の仕事は「文句」を言うこと",
     "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
     "source": "Zenn",
     "published_at": "2026-12-02T01:00:09Z",
     "description": "修正や追加の提案は、コメントまたはGitHubの編集リクエストでお待ちしております。 この記事はダイニー Advent Calendar 2026 2日目の記事です。 ダイニーで一番若いエンジニアのriya amemiya(21歳)です。 2026年11月13日に、次のイベントでこの記事と同じタイトルのLTをしました。 私自身もマネジメントされる側の一人です。 1on1での部下の仕事は、進捗の報告ではなく、文句や違和感、本音を上司に伝えることです。 「最近どう？」 「進捗は順",
-    "category": "Development",
-    "beginner_score": 7,
-    "rank_score": 72.67515787981482
-  },
-  {
-    "type": "article",
-    "title": "M5Stack StopWatchで作る自作スマートウォッチ",
-    "url": "https://zenn.dev/jigjp_engineer/articles/m5stack-stopwatch-watch",
-    "source": "Zenn",
-    "published_at": "2026-11-30T15:00:08Z",
-    "description": "この記事はjig.jp Advent Calendar 2026の12月1日分の記事です。 こんにちは。jig.jpでサーバーサイドエンジニアをしているtake20mです。 この記事では、ファームウェアや3Dプリンター製のアダプタを自作し、M5Stack StopWatchを毎日使えるスマートウォッチに改造した話を紹介します。 ファームウェアと3DデータはGitHubで公開しています。 ある日、社内のSlackの#個人開発チャンネルに「急げ〜〜〜」の一言とともに、スイッチサイ",
     "category": "Development",
     "beginner_score": 7,
     "rank_score": 70.0
@@ -188,36 +166,14 @@
   },
   {
     "type": "article",
-    "title": "AWS helps agents do more with your data",
-    "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
-    "source": "AWS Blog",
-    "published_at": "2026-12-02T16:31:02Z",
-    "description": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
-    "category": "AI",
-    "beginner_score": 5,
-    "rank_score": 57.84673195388889
-  },
-  {
-    "type": "article",
-    "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
-    "url": "https://deepmind.google/models/gemma/cellgemma",
+    "title": "Vitalik Buterin 2024: How to hard-fork to save most funds in a quantum emergency",
+    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T08:41:23Z",
+    "published_at": "2026-12-03T20:15:19Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 5,
-    "rank_score": 55.237565287222225
-  },
-  {
-    "type": "article",
-    "title": "Ty 1.0: Fast Python type checker and language server",
-    "url": "https://astral.sh/blog/ty-1.0",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-01T16:55:20Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 5,
-    "rank_score": 50.0
+    "rank_score": 57.70768029962963
   },
   {
     "type": "article",
@@ -254,14 +210,25 @@
   },
   {
     "type": "article",
-    "title": "Introducing Zero Wire, a hub for investigating critical Internet vulnerabilities",
-    "url": "https://blog.cloudflare.com/zero-wire",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-11-03T14:00:00Z",
-    "description": "Zero Wire on Cloudflare Radar pairs plain-language briefings with global attack telemetry and remediation steps. Triage critical CVEs faster and decide how to protect your infrastructure.",
+    "title": "AWS helps agents do more with your data",
+    "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data",
+    "source": "AWS Blog",
+    "published_at": "2026-12-02T16:31:02Z",
+    "description": "New AWS innovations, including Amazon Athena powered by DuckDB, Aurora PostgreSQL integration with S3 Tables, new Aurora capabilities and AWS Context, help AI agents explore business data economically, accurately and at scale.",
     "category": "AI",
     "beginner_score": 5,
     "rank_score": 50.0
+  },
+  {
+    "type": "article",
+    "title": "Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-03T12:26:38Z",
+    "description": "Comments",
+    "category": "Cloud",
+    "beginner_score": 4,
+    "rank_score": 45.103884003333334
   },
   {
     "type": "article",
@@ -272,7 +239,7 @@
     "description": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
     "category": "AI",
     "beginner_score": 4,
-    "rank_score": 47.007657879814815
+    "rank_score": 40.0
   },
   {
     "type": "article",
@@ -342,6 +309,28 @@
   },
   {
     "type": "article",
+    "title": "Orca使ってないやつおるか？",
+    "url": "https://zenn.dev/kra8/articles/777dd3cd435e89",
+    "source": "Zenn",
+    "published_at": "2026-12-02T03:20:45Z",
+    "description": "こんにちは！ 今回は、AI Agentのための開発環境であるOrcaについて書きます。 Orcaは、Claude CodeやCodex、Grokなど、さまざまなAI Agentを一元管理できるOSSのADE（Agent Development Environment）です。 一般的な機能紹介はすでに世の中にたくさんあるので、今回は個人的に「これは便利！」と感じた機能と、あえてOrcaが向いていない人について書きたいと思います。 複数のAgentに並行してタスクを任せる際、Gi",
+    "category": "AI",
+    "beginner_score": 3,
+    "rank_score": 30.0
+  },
+  {
+    "type": "article",
+    "title": "NotebookLM を Claude Code で使う：公式 MCP でメモを入れ、原本は Git に残す",
+    "url": "https://zenn.dev/motowo/articles/notebooklm-mcp-claude-code",
+    "source": "Zenn",
+    "published_at": "2026-12-01T23:00:07Z",
+    "description": "スクラップが 300 件を超え、どこに何を書いたかを grep では探しきれなくなりました。原本は Git に残したまま、NotebookLM（現 Gemini Notebook）に Claude Code から公式の MCP サーバー（以下、公式 MCP）で写しを入れ、Gemini アプリで複数のノートブックをまたいで聞くところまでは、公式の方法でできます。MCP は、AI のアプリに外部のツールをつなぐ標準の仕組みです。 筆者はスクラップ（記事のネタや下書きのメモ）を G",
+    "category": "AI",
+    "beginner_score": 3,
+    "rank_score": 30.0
+  },
+  {
+    "type": "article",
     "title": "Default styles for h1 elements are changing",
     "url": "https://developer.mozilla.org/en-US/blog/h1-element-styles",
     "source": "MDN",
@@ -364,186 +353,153 @@
   },
   {
     "type": "article",
-    "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-    "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+    "title": "NixOS 26.11",
+    "url": "https://nixos.org/blog/announcements/2026/nixos-2611",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T16:35:22Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 27.870806027962963
-  },
-  {
-    "type": "article",
-    "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-    "url": "https://www.msn.com/en-us/news/other/ar-AA2ixkub",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T16:23:29Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 27.804787509444445
-  },
-  {
-    "type": "article",
-    "title": "AI 'Prepping' for the Medium Term",
-    "url": "https://anil.recoil.org/notes/ai-prepping",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T16:04:33Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 27.69960232425926
-  },
-  {
-    "type": "article",
-    "title": "NSA Advises Immediate Transition to Post-Quantum Cryptography",
-    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T15:52:27Z",
+    "published_at": "2026-12-03T19:24:34Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.632380102037036
+    "rank_score": 27.425735855185184
   },
   {
     "type": "article",
-    "title": "Nvidia Partners with SpaceX to Launch Datacenters into Space",
-    "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+    "title": "Flux 3.1 Image",
+    "url": "https://bfl.ai/blog/flux-3-1",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T15:41:51Z",
+    "published_at": "2026-12-03T18:30:20Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.57349121314815
+    "rank_score": 27.124439558888888
   },
   {
     "type": "article",
-    "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-    "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+    "title": "Post-quantum key exchange in Tailscale v1.106",
+    "url": "https://tailscale.com/blog/pqc-key-exchange",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T14:48:05Z",
+    "published_at": "2026-12-03T18:29:02Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 27.274787509444444
+    "rank_score": 27.117217336666666
   },
   {
     "type": "article",
-    "title": "Objections to \"AI\"",
-    "url": "https://eugenrochko.com/robots",
+    "title": "Prelude 9B open European model",
+    "url": "https://openeurollm.eu/blog/prelude-announcement",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T14:34:39Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 27.200157879814814
-  },
-  {
-    "type": "article",
-    "title": "Don't Trust People Who Talk Like This",
-    "url": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T12:37:23Z",
+    "published_at": "2026-12-03T17:32:51Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.548676398333335
+    "rank_score": 26.805087707037035
   },
   {
     "type": "article",
-    "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-    "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+    "title": "Rex is now available to everyone",
+    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T12:00:58Z",
+    "published_at": "2026-12-03T17:20:53Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 26.34636158351852
+    "rank_score": 26.738606225555557
   },
   {
     "type": "article",
-    "title": "The Bitter Lesson Ate Your AI Factory",
-    "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory",
+    "title": "Show HN: ArkType 3.0 – Set-theoretic precompiled TS validator",
+    "url": "https://arktype.io/docs/blog/3.0",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T11:52:13Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 26.297750472407408
-  },
-  {
-    "type": "article",
-    "title": "TinyGo 0.45.0",
-    "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T03:49:59Z",
+    "published_at": "2026-12-03T17:15:40Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 23.618676398333335
+    "rank_score": 26.709624744074073
   },
   {
     "type": "article",
-    "title": "OpenMono: The open-source mono font",
-    "url": "https://openmono.com",
+    "title": "Laravel for COBOL",
+    "url": "https://github.com/pihedy/laravel-cobol",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T02:50:06Z",
+    "published_at": "2026-12-03T16:37:44Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 23.285991213148147
+    "rank_score": 26.498884003333334
   },
   {
     "type": "article",
-    "title": "Code-driven AI illustrations are more useful than images from image models",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+    "title": "How Far Behind Are Open-Weight Models?",
+    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T01:56:11Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 22.98645417611111
-  },
-  {
-    "type": "article",
-    "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
-    "url": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-01T20:39:45Z",
+    "published_at": "2026-12-03T16:22:57Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 21.22849121314815
+    "rank_score": 26.416754373703704
   },
   {
     "type": "article",
-    "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-    "url": "https://www.aboutamazon.com/amazon-ergo",
+    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-01T17:52:30Z",
+    "published_at": "2026-12-03T15:52:34Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 20.299324546481483
+    "rank_score": 26.247958077407407
   },
   {
     "type": "article",
-    "title": "AWS builds for more ambitious agents",
-    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
-    "source": "AWS Blog",
-    "published_at": "2026-12-01T17:52:24Z",
-    "description": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.298768990925925
-  },
-  {
-    "type": "article",
-    "title": "Advent of Code 2026",
-    "url": "https://adventofcode.com",
+    "title": "Fingerprinting Chess Players by Their Move Timings",
+    "url": "https://healeycodes.com/fingerprinting-chess-players-by-their-move-timings",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-11-30T11:52:50Z",
+    "published_at": "2026-12-03T15:40:53Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.18305067
+  },
+  {
+    "type": "article",
+    "title": "What Could Object Pascal Look Like in 2030?",
+    "url": "https://blogs.remobjects.com/2026/12/02/a-vision-for-pascal-2030-at-ekon",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-03T13:50:02Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.567217336666666
+  },
+  {
+    "type": "article",
+    "title": "All software sucks (2007)",
+    "url": "https://harmful.cat-v.org/software",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-03T13:16:56Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.383328447777778
+  },
+  {
+    "type": "article",
+    "title": "Launching S3 Wormhole",
+    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-02T21:15:08Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.039995114444444
+  },
+  {
+    "type": "article",
+    "title": "Man Hooks Up His 1994 Jeep Cherokee to ChatGPT",
+    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-02T21:04:24Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -551,10 +507,10 @@
   },
   {
     "type": "article",
-    "title": "Paprika Powers This Village in Serbia",
-    "url": "https://www.nytimes.com/interactive/2026/11/28/dining/paprika-pepper-serbia.html",
+    "title": "Steller's sea cow: First historical extinction of a marine mammal at human hands",
+    "url": "https://www.nhm.ac.uk/discover/stellers-sea-cow-first-historical-extinction-of-marine-mammal-at-human-hands.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-11-29T17:26:28Z",
+    "published_at": "2026-12-01T10:17:41Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -562,10 +518,32 @@
   },
   {
     "type": "article",
-    "title": "Cryptopocalypse",
-    "url": "https://www.argmin.net/p/cryptopocalypse",
+    "title": "Has Substack Stalled?",
+    "url": "https://nymag.com/intelligencer/article/substack-hamish-mckenzie-emily-sundberg-max-stein.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-01T15:37:49Z",
+    "published_at": "2026-12-01T14:35:49Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+    "url": "https://playground.archlang.uk",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-11-30T21:08:14Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "This Lady Is Hitting Every Shop in NYC (2024)",
+    "url": "https://annekadet.substack.com/p/locavore",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-11-30T17:24:14Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -677,6 +655,17 @@
     "source": "Cloudflare Blog",
     "published_at": "2026-11-04T14:00:00Z",
     "description": "Personal AI agents have changed how users interact with the web, blurring the lines between automated and human traffic. Learn how Cloudflare gives site owners visibility and control to manage personal agent access.",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "AWS builds for more ambitious agents",
+    "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents",
+    "source": "AWS Blog",
+    "published_at": "2026-12-01T17:52:24Z",
+    "description": "At re:Invent, AWS announced Amazon Ergo, AWS Greenlight, and new Bedrock, Graviton5, and Trainium capabilities to help customers run AI agents at scale with the right quality, cost, and control.",
     "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
@@ -804,79 +793,90 @@
   },
   {
     "type": "article",
-    "title": "Economist finds locking up students' phones adds 1–2 weeks of learning a year",
-    "url": "https://cepr.harvard.edu/news/2026/11/strict-cell-phone-bans-seem-plug-about-half-leak-harvard-economist-finds-locking",
+    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
     "source": "Hacker News",
-    "published_at": "2026-12-02T13:30:34Z",
-    "description": "129 points · 68 comments on Hacker News.",
+    "published_at": "2026-12-03T20:30:54Z",
+    "description": "14 points · 4 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 6.844139361296296
+    "rank_score": 7.794254373703704
   },
   {
     "type": "article",
-    "title": "Show HN: Code like a Viking (Hávamál programming language)",
-    "url": "https://joisig.com/code-like-a-viking",
+    "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+    "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
     "source": "Hacker News",
-    "published_at": "2026-12-02T10:27:45Z",
-    "description": "46 points · 13 comments on Hacker News.",
+    "published_at": "2026-12-03T15:40:23Z",
+    "description": "233 points · 154 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 5.828491213148148
+    "rank_score": 6.180272892222223
   },
   {
     "type": "article",
-    "title": "状態を上書きするか、操作を記録するかで変わるデータモデリング",
-    "url": "https://zenn.dev/hacobell_dev/articles/crud-vs-event-based-modeling",
-    "source": "Zenn",
-    "published_at": "2026-12-02T00:30:05Z",
-    "description": "この記事は「Hacobell Developers Advent Calendar 2026」ー 2日目の記事です。 データ設計では、データを 1 行で持ち、変更があるたびに UPDATE で書き換える、CRUD をベースにしたモデリングがよく使われます。一方で、状態を上書きせず、行われた操作を 1 件ずつ記録していくモデリングもあります。直近の開発で、この 2 つを比べる機会がありました。 この記事では、業務システムで金額を見積もる機能を題材に、2 つのモデリングで同じ業務",
-    "category": "Other",
-    "beginner_score": 0,
-    "rank_score": 2.508120842777778
-  },
-  {
-    "type": "article",
-    "title": "Finding your ISP router's credentials",
-    "url": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+    "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+    "url": "https://www.grilled.media/feed-a-bee",
     "source": "Hacker News",
-    "published_at": "2026-12-02T00:08:29Z",
-    "description": "256 points · 103 comments on Hacker News.",
-    "category": "Other",
-    "beginner_score": 0,
-    "rank_score": 2.3881208427777785
-  },
-  {
-    "type": "article",
-    "title": "android CLIを使って、Compose PreviewのUI差分をスクショテストなしでASを開かずにPR上で確認する",
-    "url": "https://zenn.dev/syarihu/articles/0fc1c752ced34b",
-    "source": "Zenn",
-    "published_at": "2026-12-02T00:00:06Z",
-    "description": "2026年10月にandroid CLIへ入った android preview render を使うと、Android Studioもエミュレータも使わずにCompose PreviewをPNGにできる 「状態ごとにPreviewを作る」をCompose実装の規約に書き、「Composableの変更があればbefore/afterを撮ってPR本文に表で貼る」をPR作成のskillに書いておくと、AIエージェントがPRを作るたびに見た目の差分がPRに載る スクリーンショットテ",
+    "published_at": "2026-12-03T14:43:06Z",
+    "description": "445 points · 141 comments on Hacker News.",
     "category": "AI",
     "beginner_score": 0,
-    "rank_score": 2.341546768703703
+    "rank_score": 5.862032151481482
   },
   {
     "type": "article",
-    "title": "AIに直接バイナリを編集させたら、コンパイラの-O3よりも早くなり、その正しさもLean 4で証明できた話",
-    "url": "https://zenn.dev/koukyosyumei/articles/c12422d128b9c6",
-    "source": "Zenn",
-    "published_at": "2026-12-01T22:42:35Z",
-    "description": "こんにちは。コロンビア大学でシステムセキュリティ・ソフトウェア検証などを研究している Koukyosyumei です。 前回の記事では、Rustのような型システムをアセンブリそのものに導入することで、機械語レベルでメモリ安全性を検査し、さらにその型検査器の健全性をLean 4で証明するNoCompilerというツールを紹介しました。 さて、今回はNoCompilerに、2つの機械語プログラムの機能等価性（Functional Equivalence）を形式検証する機能を追加し",
+    "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+    "url": "https://github.com/giovantenne/nixorium",
+    "source": "Hacker News",
+    "published_at": "2026-12-03T14:15:12Z",
+    "description": "102 points · 36 comments on Hacker News.",
     "category": "AI",
     "beginner_score": 0,
-    "rank_score": 1.9108986205555567
+    "rank_score": 5.7070321514814815
   },
   {
     "type": "article",
-    "title": "The Moat Is Sinking",
-    "url": "https://sharamp.com/personal/moat",
+    "title": "Mistral Crash Dynamics, aka Crashtral",
+    "url": "https://mistral.ai/news/mistral-crash-dynamics",
     "source": "Hacker News",
-    "published_at": "2026-12-01T22:15:36Z",
-    "description": "242 points · 268 comments on Hacker News.",
+    "published_at": "2026-12-03T14:02:25Z",
+    "description": "95 points · 7 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 1.7609912131481487
+    "rank_score": 5.636013632962963
+  },
+  {
+    "type": "article",
+    "title": "Transferring Human Thoughts into Qwen",
+    "url": "https://ruxytrace.com/research/thought-transfer",
+    "source": "Hacker News",
+    "published_at": "2026-12-03T13:20:42Z",
+    "description": "181 points · 102 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 5.404254373703703
+  },
+  {
+    "type": "article",
+    "title": "I wish we’d stop talking about how we’re going to cure cancer",
+    "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
+    "source": "Hacker News",
+    "published_at": "2026-12-03T12:40:15Z",
+    "description": "1185 points · 701 comments on Hacker News.",
+    "category": "Development",
+    "beginner_score": 0,
+    "rank_score": 5.179532151481482
+  },
+  {
+    "type": "article",
+    "title": "Antigravity で始めるエージェントスウォーム開発（後編）：12 時間ベンチマークと agy swarm playbook",
+    "url": "https://zenn.dev/google_cloud_jp/articles/antigravity-agent-swarm-part2",
+    "source": "Zenn",
+    "published_at": "2026-12-03T08:17:55Z",
+    "description": "佐藤一憲（Google Cloud, Developer Advocate） English version 前編では、スウォーム開発が求められる理由と Antigravity の /swarm の仕組みを紹介しました。前編の最後で触れたとおり、92 件のバックログを素の /swarm に渡して 12 時間走らせると、スコアは 65.8 点にとどまりました。ワーカーはまとめ役の指示待ちになり（平均 6.4 体のうち実際に動いていたのは 2.8 体だけ）、84 回の並列マージの",
+    "category": "Cloud",
+    "beginner_score": 0,
+    "rank_score": 3.7221247440740743
   }
 ]
