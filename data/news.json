@@ -56,12 +56,12 @@
   },
   {
     "type": "article",
-    "title": "GitHub Copilot FusionとAutoの違い、どのモデルが使われたかを確認する方法",
-    "url": "https://zenn.dev/headwaters/articles/copilot-fusion-vs-auto",
+    "title": "GitHub Actions の cron が7時間遅れたのでCloudflare Workers から起動するようにした",
+    "url": "https://zenn.dev/fusic/articles/36d293c5202806",
     "source": "Zenn",
-    "published_at": "2026-12-03T08:12:51Z",
-    "description": "GitHub Universe 2026（2026年10月28日）でGitHub Copilot FusionがGAになりました。 Fusionは「モデルを選ばなくていい」機能です。ただ、選ばなくていいからこそ「で、実際どのモデルが動いたの？」「AI Creditsはどのモデルに消えたの？」が気になります。 特にBusiness / Enterpriseで管理者をしている方や、チームのクレジット消費を追っている方には切実な問題です。 この記事では、公式ドキュメントとChang",
-    "category": "AI",
+    "published_at": "2026-12-04T00:06:50Z",
+    "description": "Xに作品の紹介を投稿していたのですが、毎回自分で紹介文を書き画像も作っていて正直めんどうだったので自動化することにしました。 いまは1日2回、定時に投稿するbotとして動いています。流れはこんな感じです。 12:00に下書き（紹介文と画像）を作ってSlackに「確認してください」と送る 確認してOKならSlackのメッセージに✅を押す 20:00と22:00に✅のついた下書きを投稿する 全部おまかせにするのは怖かったので、投稿前の確認だけは人がやるようにしています。 処理はG",
+    "category": "Cloud",
     "beginner_score": 9,
     "rank_score": 90.0
   },
@@ -133,6 +133,17 @@
   },
   {
     "type": "article",
+    "title": "マネジメントされる側の仕事は「文句」を言うこと",
+    "url": "https://zenn.dev/dinii/articles/890aaffdf0dfeb",
+    "source": "Zenn",
+    "published_at": "2026-12-02T01:00:09Z",
+    "description": "修正や追加の提案は、コメントまたはGitHubの編集リクエストでお待ちしております。 この記事はダイニー Advent Calendar 2026 2日目の記事です。 ダイニーで一番若いエンジニアのriya amemiya(21歳)です。 2026年11月13日に、次のイベントでこの記事と同じタイトルのLTをしました。 私自身もマネジメントされる側の一人です。 1on1での部下の仕事は、進捗の報告ではなく、文句や違和感、本音を上司に伝えることです。 「最近どう？」 「進捗は順",
+    "category": "Development",
+    "beginner_score": 7,
+    "rank_score": 70.0
+  },
+  {
+    "type": "article",
     "title": "JavaScript Temporal is coming",
     "url": "https://developer.mozilla.org/en-US/blog/javascript-temporal-is-coming",
     "source": "MDN",
@@ -166,14 +177,14 @@
   },
   {
     "type": "article",
-    "title": "NitroUIファーストインプレッション - Reactで書ける、ハイパフォーマンスなモバイルアプリのフレームワーク",
-    "url": "https://zenn.dev/tellernovel_inc/articles/nitro-ui-first-impression",
-    "source": "Zenn",
-    "published_at": "2026-12-03T09:22:54Z",
-    "description": "こんにちは！テラーノベルでiOS/Android/Webとフロントエンド周りを担当している@kazutoyoです！ React Native界隈で有名なMargeloから、「NitroUI」という、ReactとTypeScriptでネイティブアプリを作る新しいフレームワークが公開されました。 （ちなみにMargeloはNitro ModulesやVisionCameraの開発元で、最近Callstackに買収されています） 先日、Expoの新しいフレームワーク「Exact」で",
+    "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+    "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T22:28:51Z",
+    "description": "Comments",
     "category": "Web",
     "beginner_score": 5,
-    "rank_score": 50.0
+    "rank_score": 56.49343148416666
   },
   {
     "type": "article",
@@ -218,17 +229,6 @@
     "category": "AI",
     "beginner_score": 5,
     "rank_score": 50.0
-  },
-  {
-    "type": "article",
-    "title": "Cloudflare will be fully post-quantum in 2027",
-    "url": "https://blog.cloudflare.com/project-quantum-leap",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T12:26:38Z",
-    "description": "Comments",
-    "category": "Cloud",
-    "beginner_score": 4,
-    "rank_score": 40.556965114537036
   },
   {
     "type": "article",
@@ -309,28 +309,6 @@
   },
   {
     "type": "article",
-    "title": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\"",
-    "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-    "source": "Hacker News",
-    "published_at": "2026-12-04T04:14:12Z",
-    "description": "222 points · 187 comments on Hacker News.",
-    "category": "AI",
-    "beginner_score": 3,
-    "rank_score": 35.8212243737963
-  },
-  {
-    "type": "article",
-    "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
-    "url": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
-    "source": "Hacker News",
-    "published_at": "2026-12-03T20:15:19Z",
-    "description": "168 points · 66 comments on Hacker News.",
-    "category": "Other",
-    "beginner_score": 3,
-    "rank_score": 33.16076141083333
-  },
-  {
-    "type": "article",
     "title": "Default styles for h1 elements are changing",
     "url": "https://developer.mozilla.org/en-US/blog/h1-element-styles",
     "source": "MDN",
@@ -353,6 +331,182 @@
   },
   {
     "type": "article",
+    "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+    "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-05T01:56:13Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 27.645468521203703
+  },
+  {
+    "type": "article",
+    "title": "Tinybrowser: A browser running directly in the browser",
+    "url": "https://tinybrowser.ericc.ch",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-05T01:48:41Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 27.60361666935185
+  },
+  {
+    "type": "article",
+    "title": "Millennium Prize Problems Update",
+    "url": "https://www.claymath.org/news/millennium-prize-problems-update",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-05T01:15:34Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 27.41963518787037
+  },
+  {
+    "type": "article",
+    "title": "OpenAI math papers: exotic four-spheres, smooth Poincaré conjecture false",
+    "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-05T01:08:51Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 27.382320373055556
+  },
+  {
+    "type": "article",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "url": "https://echo.ls/dots-cwc",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-05T00:32:42Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 27.18148703972222
+  },
+  {
+    "type": "article",
+    "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+    "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T22:01:24Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 26.340931484166667
+  },
+  {
+    "type": "article",
+    "title": "I just heard from a reliable source that ECC P-256 was broken",
+    "url": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T21:25:29Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.14139444712963
+  },
+  {
+    "type": "article",
+    "title": "Measuring model capabilities for pacing the frontier",
+    "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T19:32:35Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.51417222490741
+  },
+  {
+    "type": "article",
+    "title": "Our next chapter: Thunderbird Technologies Corporation",
+    "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T18:12:51Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.071209261944446
+  },
+  {
+    "type": "article",
+    "title": "Claude still falls for old jailbreak exploits",
+    "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T18:03:19Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 25.01824629898148
+  },
+  {
+    "type": "article",
+    "title": "Open Source Volumetric Capture",
+    "url": "https://ritmps.github.io/chumps",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T18:01:59Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.010838891574075
+  },
+  {
+    "type": "article",
+    "title": "Rare books destroyed in truck crash, upending Oakland man's future",
+    "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T17:56:12Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.978709261944445
+  },
+  {
+    "type": "article",
+    "title": "Into which trinitarian heresy hath ye fallen?",
+    "url": "https://blesswrong.com",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T17:48:54Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.93815370638889
+  },
+  {
+    "type": "article",
+    "title": "The spectrum between coding and vibe coding",
+    "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T16:33:53Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.52139444712963
+  },
+  {
+    "type": "article",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T16:00:11Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 24.33417222490741
+  },
+  {
+    "type": "article",
+    "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
+    "url": "https://cleanyour.tv",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-04T15:44:29Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.246950002685185
+  },
+  {
+    "type": "article",
     "title": "An OS with no threads: The Actor Model",
     "url": "https://www.timdbg.com/posts/dbgos-actor-model",
     "source": "Hacker News (RSS)",
@@ -360,29 +514,7 @@
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.599094744166667
-  },
-  {
-    "type": "article",
-    "title": "How I almost found the eMudhra d=4 Private Key",
-    "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T09:15:31Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 27.495205855277778
-  },
-  {
-    "type": "article",
-    "title": "Avoiding embarrassment is getting expensive",
-    "url": "https://tornikeo.com/avoiding-embarrassment",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T07:29:18Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 26.905113262685184
+    "rank_score": 22.189912965648148
   },
   {
     "type": "article",
@@ -393,73 +525,29 @@
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 26.879742892314816
+    "rank_score": 21.470561113796297
   },
   {
     "type": "article",
-    "title": "Future of Software Is Open Source",
-    "url": "https://bexx.io/post/future-of-software-is-open-source",
+    "title": "Boris and Tibo: Silicon Valley Embraces the Franchise Player",
+    "url": "https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T06:34:56Z",
+    "published_at": "2026-12-03T00:58:03Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.60307622564815
+    "rank_score": 20.0
   },
   {
     "type": "article",
-    "title": "Keeping HTTPS Connections Safe in Chrome",
-    "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T05:16:56Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 26.169742892314815
-  },
-  {
-    "type": "article",
-    "title": "Memtest86+ v9.10 adds NUMA support for multi-socket servers",
-    "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T04:17:06Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 25.837335484907406
-  },
-  {
-    "type": "article",
-    "title": "Qwen4-35B-A3B",
-    "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T02:12:12Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 25.143446596018517
-  },
-  {
-    "type": "article",
-    "title": "Am I a developer or just a good Googler? (2013)",
-    "url": "https://www.hanselman.com/blog/am-i-really-a-developer-or-just-a-good-googler",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T01:49:01Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 25.014650299722224
-  },
-  {
-    "type": "article",
-    "title": "I quit big tech to build with AI",
-    "url": "https://drawsolve.com/blog/building-with-ai",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-04T00:55:48Z",
-    "description": "Comments",
+    "title": "フロントエンドリプレイスのつまずきから考える、AI時代のテスト設計",
+    "url": "https://zenn.dev/hacobell_dev/articles/frontend-replace-ai-test-design",
+    "source": "Zenn",
+    "published_at": "2026-12-04T00:00:13Z",
+    "description": "ハコベルのシステム開発部でエンジニアをしている磯貝です。 Hacobell Developers Advent Calendar 2026 4日目の記事になります。 ハコベルではフロントエンドを Vue.js から React へ置き換えるリプレイスプロジェクトを進めています。 この記事では、そのリプレイスでテスト設計に AI をどう活用してきたか、それから、その反省について書いていきます。 このプロジェクトは、2024年から続いている息の長いプロジェクトです。 私は去年の1",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 24.719002151574074
+    "rank_score": 20.0
   },
   {
     "type": "article",
@@ -470,104 +558,16 @@
     "description": "この記事は MIXI Advent Calendarの4日目の記事です。 以前、L7 のゼロトラストプロキシをどこまでマネージドで作れるか検討した、という記事を書きました。 この記事の最後で「B-2 のパターンを採用することにしました」と書いていたのですが、その後、結局 Cloudflare One（Cloudflare Zero Trust）を導入することになりました。 今回は、社内で利用していたゼロトラスト製品と SSL VPN を、Cloudflare One に移行し",
     "category": "Cloud",
     "beginner_score": 2,
-    "rank_score": 23.766594744166667
-  },
-  {
-    "type": "article",
-    "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-    "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T20:30:54Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.247335484907406
-  },
-  {
-    "type": "article",
-    "title": "Post-quantum key exchange in Tailscale v1.106",
-    "url": "https://tailscale.com/blog/pqc-key-exchange",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T18:29:02Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 22.57029844787037
-  },
-  {
-    "type": "article",
-    "title": "Prelude 9B open European model",
-    "url": "https://openeurollm.eu/blog/prelude-announcement",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T17:32:51Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 22.25816881824074
-  },
-  {
-    "type": "article",
-    "title": "Rex is now available to everyone",
-    "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T17:20:53Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 22.19168733675926
-  },
-  {
-    "type": "article",
-    "title": "Laravel for COBOL",
-    "url": "https://github.com/pihedy/laravel-cobol",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T16:37:44Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.951965114537035
-  },
-  {
-    "type": "article",
-    "title": "How far behind are open-weight models?",
-    "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T16:22:57Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.86983548490741
-  },
-  {
-    "type": "article",
-    "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
-    "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-03T15:52:34Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.701039188611112
-  },
-  {
-    "type": "article",
-    "title": "Man hooks up his 1994 Jeep Cherokee to ChatGPT",
-    "url": "https://www.thedrive.com/news/man-hooks-up-his-1994-jeep-cherokee-to-chatgpt-and-the-results-are-astounding",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T21:04:24Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
     "rank_score": 20.0
   },
   {
     "type": "article",
-    "title": "Launching S3 Wormhole",
-    "url": "https://www.daemonology.net/blog/2026-12-02-Launching-S3-Wormhole.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-02T21:15:08Z",
-    "description": "Comments",
-    "category": "Web",
+    "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+    "url": "https://blog.cloudflare.com/project-quantum-leap",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-03T12:13:29Z",
+    "description": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027",
+    "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -804,79 +804,79 @@
   },
   {
     "type": "article",
-    "title": "Plain Text Accounting",
-    "url": "https://plaintextaccounting.org",
+    "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+    "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
     "source": "Hacker News",
-    "published_at": "2026-12-04T04:29:23Z",
-    "description": "18 points · 2 comments on Hacker News.",
+    "published_at": "2026-12-04T22:12:40Z",
+    "description": "126 points · 73 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 6.4035240767592585
+  },
+  {
+    "type": "article",
+    "title": "Minimax M4 Benchmarks on Artificial Analysis",
+    "url": "https://artificialanalysis.ai/models/minimax-m4",
+    "source": "Hacker News",
+    "published_at": "2026-12-04T20:35:27Z",
+    "description": "44 points · 18 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 5.863431484166667
+  },
+  {
+    "type": "article",
+    "title": "C64 3D first person game written in assembly by an LLM",
+    "url": "https://github.com/needlestack/lest-c64",
+    "source": "Hacker News",
+    "published_at": "2026-12-04T19:33:25Z",
+    "description": "107 points · 40 comments on Hacker News.",
     "category": "AI",
     "beginner_score": 0,
-    "rank_score": 5.905576225648148
+    "rank_score": 5.518801854537037
   },
   {
     "type": "article",
-    "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
-    "url": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+    "title": "Rust (game) is being rewritten in C#",
+    "url": "https://rust.facepunch.com/news/skin-deep",
     "source": "Hacker News",
-    "published_at": "2026-12-03T23:09:47Z",
-    "description": "235 points · 657 comments on Hacker News.",
+    "published_at": "2026-12-04T18:57:46Z",
+    "description": "86 points · 99 comments on Hacker News.",
+    "category": "Development",
+    "beginner_score": 0,
+    "rank_score": 5.320746298981482
+  },
+  {
+    "type": "article",
+    "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+    "url": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9",
+    "source": "Hacker News",
+    "published_at": "2026-12-04T18:28:08Z",
+    "description": "121 points · 22 comments on Hacker News.",
+    "category": "Web",
+    "beginner_score": 0,
+    "rank_score": 5.156116669351852
+  },
+  {
+    "type": "article",
+    "title": "I pen plotted secp256k1 (Bitcoin's elliptic curve)",
+    "url": "https://harmonique.one/posts/i-pen-plotted-secp256k1-bitcoin-s-elliptic-curve",
+    "source": "Hacker News",
+    "published_at": "2026-12-04T16:47:29Z",
+    "description": "187 points · 46 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 4.130020670092592
+    "rank_score": 4.596950002685185
   },
   {
     "type": "article",
-    "title": "Pod のメモリについては requests = limits にしろって偉い人が言ってました",
-    "url": "https://zenn.dev/ntk221/articles/7ee645d6176432",
-    "source": "Zenn",
-    "published_at": "2026-12-03T22:00:07Z",
-    "description": "Qiita 3-shake Advent Calendar 2026 (シリーズ2) 4日目どす。 Natan Yellin さんが What Everyone Should Know About Kubernetes Memory Limits というブログで書いています。しかもその中で、Kubernetes のメンテナである Tim Hockin さんの「Always set memory limit == request」という発言まで引いています。偉い人が偉い人を引用",
-    "category": "Cloud",
-    "beginner_score": 0,
-    "rank_score": 3.7429836330555553
-  },
-  {
-    "type": "article",
-    "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
-    "url": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous",
+    "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
+    "url": "https://github.com/weavon/weavon",
     "source": "Hacker News",
-    "published_at": "2026-12-03T21:41:18Z",
-    "description": "312 points · 223 comments on Hacker News.",
-    "category": "Other",
+    "published_at": "2026-12-04T16:03:19Z",
+    "description": "229 points · 105 comments on Hacker News.",
+    "category": "Development",
     "beginner_score": 0,
-    "rank_score": 3.638446596018518
-  },
-  {
-    "type": "article",
-    "title": "Honeypots that hack the hacking agent back",
-    "url": "https://github.com/NebuSec/ArtexPot",
-    "source": "Hacker News",
-    "published_at": "2026-12-03T21:20:34Z",
-    "description": "99 points · 25 comments on Hacker News.",
-    "category": "AI",
-    "beginner_score": 0,
-    "rank_score": 3.5232614108333333
-  },
-  {
-    "type": "article",
-    "title": "マンションの屋上にStarlinkを置かせてもらった話",
-    "url": "https://zenn.dev/oukoda/articles/d3f7bfa8771698",
-    "source": "Zenn",
-    "published_at": "2026-12-03T20:00:57Z",
-    "description": "こちらは、GENDA Advent Calendar 2026 シリーズ3 4日目の記事です。 こんにちは！ みなさんは時間帯によって通信速度がガクッと落ちて困った経験はありませんか？ 私はマンションに住んでいるんですが、夜になるとネットが遅くなることにずっと悩まされていました。 夜（20〜23時台）は平均で8Mbpsくらいしか出ていませんでした。 最終的にStarlinkを導入したところ、導入直後の数日間の計測では、夜（20〜23時台）の通信速度が約20倍になりました。 こ",
-    "category": "Other",
-    "beginner_score": 0,
-    "rank_score": 3.0809465960185185
-  },
-  {
-    "type": "article",
-    "title": "Flux 3.1 Image",
-    "url": "https://bfl.ai/blog/flux-3-1",
-    "source": "Hacker News",
-    "published_at": "2026-12-03T18:30:20Z",
-    "description": "156 points · 48 comments on Hacker News.",
-    "category": "Other",
-    "beginner_score": 0,
-    "rank_score": 2.577520670092593
+    "rank_score": 4.351579632314815
   }
 ]
