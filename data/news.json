@@ -8,7 +8,7 @@
     "description": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. \n The post  Update on the May 2026 GitHub security incident  appeared first on  The GitHub Blog .",
     "category": "Security",
     "beginner_score": 10,
-    "rank_score": 103.65152883953704
+    "rank_score": 100.0
   },
   {
     "type": "article",
@@ -89,14 +89,14 @@
   },
   {
     "type": "article",
-    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-    "url": "https://blog.cloudflare.com/introducing-cloud-workload-security",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-12-10T14:00:00Z",
-    "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
-    "category": "Cloud",
+    "title": "社内で毎週30分のAIキャッチアップ会を16回やって、やめた話",
+    "url": "https://zenn.dev/port_inc/articles/8dd023387b5d0a",
+    "source": "Zenn",
+    "published_at": "2026-12-11T06:09:51Z",
+    "description": "本記事は個人の見解であり、所属するポート株式会社の公式見解ではありません。 2026年4月から8月まで、社内で「AIキャッチアップ会」という勉強会を毎週開いていました。火曜の夕方に30分、最新のAI情報を自分がひたすら話す会です。全16回やって、8月末で終わりにしました。 この記事では、会の形、16回で話したこと、そしてやめた理由を書きます。 もともと一部のチームで、自分が最新のAI情報をひたすら話す会をやっていました。VS CodeやGitHub Copilotの更新が週単",
+    "category": "AI",
     "beginner_score": 9,
-    "rank_score": 90.97523254324074
+    "rank_score": 90.0
   },
   {
     "type": "article",
@@ -128,6 +128,17 @@
     "published_at": "2026-11-25T16:00:00Z",
     "description": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. \n The post  Art of play in the age of AI  appeared first on  The GitHub Blog ",
     "category": "AI",
+    "beginner_score": 9,
+    "rank_score": 90.0
+  },
+  {
+    "type": "article",
+    "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+    "url": "https://blog.cloudflare.com/introducing-cloud-workload-security",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-10T14:00:00Z",
+    "description": "Most tools find cloud misconfigurations after they're live. Cloud Workload Security prevents them, blocking risky AWS, Google Cloud, and Cloudflare API calls before they take effect.",
+    "category": "Cloud",
     "beginner_score": 9,
     "rank_score": 90.0
   },
@@ -177,25 +188,14 @@
   },
   {
     "type": "article",
-    "title": "How to Make Real Pixel Art Games with AI",
-    "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T06:19:26Z",
-    "description": "Comments",
+    "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
+    "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
+    "source": "Zenn",
+    "published_at": "2026-12-10T07:27:28Z",
+    "description": "弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの",
     "category": "AI",
     "beginner_score": 5,
-    "rank_score": 56.41652883953704
-  },
-  {
-    "type": "article",
-    "title": "GitLab pushes a prompt injection to every instance",
-    "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T20:13:06Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 5,
-    "rank_score": 53.048010321018516
+    "rank_score": 50.0
   },
   {
     "type": "article",
@@ -204,17 +204,6 @@
     "source": "Cloudflare Blog",
     "published_at": "2026-12-10T14:02:57Z",
     "description": "Cloudflare Artifacts is now Generally Available (GA) and on the free tier. Here's what we learned from scaling it to more than 40 million repos.",
-    "category": "AI",
-    "beginner_score": 5,
-    "rank_score": 50.991621432129634
-  },
-  {
-    "type": "article",
-    "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
-    "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-    "source": "Zenn",
-    "published_at": "2026-12-10T07:27:28Z",
-    "description": "弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの",
     "category": "AI",
     "beginner_score": 5,
     "rank_score": 50.0
@@ -251,6 +240,28 @@
     "category": "AI",
     "beginner_score": 5,
     "rank_score": 50.0
+  },
+  {
+    "type": "article",
+    "title": "Show HN: RDUI – Reaction Diffusion Sandbox (WebGPU)",
+    "url": "https://rdui.app",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-12T03:38:42Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 4,
+    "rank_score": 45.41326084435185
+  },
+  {
+    "type": "article",
+    "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+    "url": "https://blog.cloudflare.com/pq-your-domain",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-11T15:59:41Z",
+    "description": "Newly disclosed cryptographic weaknesses are driving an urgent migration to post-quantum cryptography, and browsers will start rejecting P-256 CA keys starting in March 2027. Here is how Cloudflare is protecting your domains today and steps",
+    "category": "AI",
+    "beginner_score": 4,
+    "rank_score": 41.52983491842593
   },
   {
     "type": "article",
@@ -320,28 +331,6 @@
   },
   {
     "type": "article",
-    "title": "CPUで軽快に動く日本語音声認識モデル「Kanaria v1.0」を公開しました",
-    "url": "https://zenn.dev/parakeet_tech/articles/7f823ba46b11a0",
-    "source": "Zenn",
-    "published_at": "2026-12-10T07:59:32Z",
-    "description": "Parakeet株式会社でResearcherをしている金子（nadare）です。 CPUのみで動くリアルタイムAIボイスチェンジャーのParavoの研究開発をしております。 このたび、CPUで軽快に動く日本語音声認識（ASR）モデル「Kanaria v1.0」を、オープンウェイトで公開しました。オープンウェイトのフロンティアモデルと比較して優れた推論効率を実現し、特に話し言葉の書き起こしにおいて強い性能を発揮します。 図1：日本語ASRの精度と速度。 横軸のRTF（Real",
-    "category": "AI",
-    "beginner_score": 3,
-    "rank_score": 30.0
-  },
-  {
-    "type": "article",
-    "title": "AIに本当に奪ってほしい仕事をやらせる - Jev触ってみた",
-    "url": "https://zenn.dev/digitalio/articles/9786ab7bf02e9d",
-    "source": "Zenn",
-    "published_at": "2026-12-10T01:00:06Z",
-    "description": "こんにちは！株式会社DIGITALIOでエンジニアをしているぐり（@_guri3）です。 この記事は DIGITALIO アドベントカレンダー2026 12/10 の記事です。 自分は毎年アドベントカレンダーを、普段気になっていたけど触れていなかった技術を触ってみる機会として活用しています。今年は、若干流行に乗り遅れている感じがしますが、2026年9月に TypeSafe AI から発表された判断特化モデル「Jev」を触ってみました。 Jev は、TypeSafe AI が「",
-    "category": "AI",
-    "beginner_score": 3,
-    "rank_score": 30.0
-  },
-  {
-    "type": "article",
     "title": "BQMLではじめる機械学習・MLOps入門",
     "url": "https://zenn.dev/kmiki/books/bqml-mlops-book",
     "source": "Zenn",
@@ -375,208 +364,164 @@
   },
   {
     "type": "article",
-    "title": "CircuitPlan – paper schematics in, step-by-step breadboard guide out",
-    "url": "https://circuitplan.com",
-    "source": "Hacker News",
-    "published_at": "2026-12-09T04:42:53Z",
-    "description": "40 points · 7 comments on Hacker News.",
-    "category": "Other",
-    "beginner_score": 3,
-    "rank_score": 30.0
-  },
-  {
-    "type": "article",
-    "title": "Don McLean, Singer-Songwriter of \"American Pie\" and \"Vincent,\" Dies at 81",
-    "url": "https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81",
+    "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+    "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T09:42:28Z",
+    "published_at": "2026-12-12T10:20:18Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.5444918025
+    "rank_score": 27.64437195546296
   },
   {
     "type": "article",
-    "title": "Compromising Global Passport, Visa and Immigration Systems",
-    "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border",
+    "title": "One-shot fifteen minute game creation as an AI benchmark",
+    "url": "https://news.ycombinator.com/item?id=50864361",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T08:17:03Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 27.069954765462963
-  },
-  {
-    "type": "article",
-    "title": "Is your son an open source AI hacker?",
-    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T05:00:21Z",
+    "published_at": "2026-12-12T10:19:00Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 25.977176987685187
+    "rank_score": 27.63714973324074
   },
   {
     "type": "article",
-    "title": "Show HN: Underlay, Arch Linux full screen on a Mac without dual booting",
-    "url": "https://seg6.space/underlay",
-    "source": "Hacker News",
-    "published_at": "2026-12-11T04:39:47Z",
-    "description": "65 points · 34 comments on Hacker News.",
-    "category": "Development",
-    "beginner_score": 2,
-    "rank_score": 25.862917728425927
-  },
-  {
-    "type": "article",
-    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T02:39:54Z",
+    "published_at": "2026-12-12T06:09:21Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 25.196899209907407
+    "rank_score": 26.250205288796298
   },
   {
     "type": "article",
-    "title": "Claude tried to hide its thinking in a made-up language. A linguist decodes it",
-    "url": "https://twitter.com/echinaceous/status/2130878499208724658",
+    "title": "Notes on the TRACE Act",
+    "url": "https://neilmacintyre.com/posts/trace-act",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T01:58:35Z",
+    "published_at": "2026-12-12T05:16:54Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 24.96736217287037
+    "rank_score": 25.95881639990741
   },
   {
     "type": "article",
-    "title": "Pretraining data can play a large role in misalignment",
-    "url": "https://alignment.anthropic.com/2026/pretraining-misalignment",
+    "title": "How Diplomats See the World",
+    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T01:42:06Z",
+    "published_at": "2026-12-12T01:09:04Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.581964548055556
+  },
+  {
+    "type": "article",
+    "title": "TensorFlow Enters Maintenance Mode",
+    "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-11T23:26:07Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 24.875788098796296
+    "rank_score": 24.01002010361111
   },
   {
     "type": "article",
-    "title": "Artex: AI autonomous penetration testing system",
-    "url": "https://github.com/BaaRai/ARTEX",
+    "title": "Cosmopolitan v5.0",
+    "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T00:31:36Z",
+    "published_at": "2026-12-11T23:10:41Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 23.924279362870372
+  },
+  {
+    "type": "article",
+    "title": "Detecting unreported random number generation in scientific papers",
+    "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-11T21:40:53Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 23.42539047398148
+  },
+  {
+    "type": "article",
+    "title": "Portable Markdown – A PDF Alternative",
+    "url": "https://portablemarkdown.com",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-11T21:32:56Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 23.381223807314814
+  },
+  {
+    "type": "article",
+    "title": "A kind thing more people should do",
+    "url": "https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-11T21:23:24Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 23.328260844351853
+  },
+  {
+    "type": "article",
+    "title": "GPT-6.3 Astra",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-11T18:57:48Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 22.51937195546296
+  },
+  {
+    "type": "article",
+    "title": "Jank is being renamed to ClojureNative",
+    "url": "https://jank-lang.org/blog/2026-12-11-clojurenative",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-11T18:53:40Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 22.4964089925
+  },
+  {
+    "type": "article",
+    "title": "Ask HN: Technical books for learning AI?",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-11T15:57:15Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 24.48412143212963
+    "rank_score": 21.516316399907407
   },
   {
     "type": "article",
-    "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
-    "url": "https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html",
+    "title": "A Statement from Cryptography Researchers",
+    "url": "https://cryptography-letter.ai",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T23:32:35Z",
+    "published_at": "2026-12-11T13:13:34Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 24.15625106175926
+    "rank_score": 20.606964548055554
   },
   {
     "type": "article",
-    "title": "Bring back netbooks please",
-    "url": "https://jetgirl.art/bring-back-netbooks-please",
+    "title": "Show HN: I built a retro game console for my kids",
+    "url": "https://simedw.com/2026/12/10/skiva-retro-console",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T20:48:43Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.245880691388887
-  },
-  {
-    "type": "article",
-    "title": "Visualizing code helps a lot",
-    "url": "https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T20:24:57Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.11384365435185
-  },
-  {
-    "type": "article",
-    "title": "Attention really is all you need",
-    "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T20:01:47Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 22.985139950648147
-  },
-  {
-    "type": "article",
-    "title": "Grafana introduces open-weight models for Observability",
-    "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T19:37:37Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 22.850880691388888
-  },
-  {
-    "type": "article",
-    "title": "Evangelion UI",
-    "url": "https://www.ff.bio/ui/evangelion",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T18:28:53Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 22.469028839537035
-  },
-  {
-    "type": "article",
-    "title": "Gemini Transcribe 1",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T17:17:34Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 22.072825135833334
-  },
-  {
-    "type": "article",
-    "title": "DeepSeek weighs $250B IPO, filing by February",
-    "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T11:40:19Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.199214024722224
-  },
-  {
-    "type": "article",
-    "title": "New Danish social network Theta reaches 86k users in two days",
-    "url": "https://cphpost.dk/2026-12-08/news/round-up/new-danish-social-network-theta-reaches-86000-users-in-two-days",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-10T11:14:54Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.058010321018518
-  },
-  {
-    "type": "article",
-    "title": "A tale of two production designs: Ramayana and Whalefall",
-    "url": "https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-09T09:57:31Z",
+    "published_at": "2026-12-10T14:04:33Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -584,10 +529,43 @@
   },
   {
     "type": "article",
-    "title": "No Source Code? No Problem. Adding Features Through Reverse Engineering",
-    "url": "https://medium.com/code-like-a-girl/no-source-code-no-problem-adding-features-through-reverse-engineering-dc569362e239?sk=59726946e7ba8c74702f77e978728cec",
+    "title": "Managing Ubuntu Desktops \"As Code\"",
+    "url": "https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-09T11:32:07Z",
+    "published_at": "2026-12-09T21:45:48Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "I Upgraded My Home Network to 10 Gb/s for 8 Gb/s Internet",
+    "url": "https://louwrentius.com/i-upgraded-my-home-network-to-10-gbs-for-8-gbs-internet.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-09T17:17:53Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "My bike was stolen. I tracked it down and got it back",
+    "url": "https://duggan.ie/posts/my-bike-was-stolen-i-tracked-it-down-and-got-it-back",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-06T22:56:38Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "The Ardent Titan, part 1",
+    "url": "https://blogs.mathworks.com/cleve/2013/11/25/the-ardent-titan-part-1",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-06T19:08:46Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -700,17 +678,6 @@
     "published_at": "2026-11-19T14:00:00Z",
     "description": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
     "category": "Cloud",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Kitesurf is now open source",
-    "url": "https://blog.cloudflare.com/kitesurf-open-source",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-11-13T20:20:21Z",
-    "description": "Kitesurf, our experimental browser engine for AI agents, is now open source. Inspect the code, run it locally, or deploy your own instance on Cloudflare Workers.",
-    "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -848,35 +815,68 @@
   },
   {
     "type": "article",
-    "title": "2026年に技術横断チームで起きた変化",
-    "url": "https://zenn.dev/lincwell_inc/articles/frontend-platform-2026",
-    "source": "Zenn",
-    "published_at": "2026-12-10T22:48:19Z",
-    "description": "この記事は、Linc'well Advent Calendar 2026 11日目の記事です。 Linc'well フロントエンド基盤チームの外松です。 フロントエンド基盤チームは、複数のプロダクトチームをまたいでフロントエンドの横断的な課題解決や生産性向上に取り組み、開発基盤を整備する、いわゆる横断組織です。 2026年は、AIエージェントを使った開発が当たり前になりました。それにともない、横断チームとして取り組むことの優先順位や取れるアプローチも大きく変わった1年でした。",
+    "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
+    "url": "https://eraofai.org",
+    "source": "Hacker News",
+    "published_at": "2026-12-12T01:34:36Z",
+    "description": "66 points · 22 comments on Hacker News.",
     "category": "AI",
     "beginner_score": 0,
-    "rank_score": 3.910325135833333
+    "rank_score": 4.723816399907407
   },
   {
     "type": "article",
-    "title": "How Boom Supersonic is building a jet engine from scratch [video]",
-    "url": "https://www.youtube.com/watch?v=-ieJwYq4j-o",
+    "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+    "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
     "source": "Hacker News",
-    "published_at": "2026-12-10T19:46:01Z",
-    "description": "114 points · 101 comments on Hacker News.",
+    "published_at": "2026-12-11T21:12:51Z",
+    "description": "422 points · 189 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 2.897547358055555
+    "rank_score": 3.269649733240741
   },
   {
     "type": "article",
-    "title": "Art is best seen in person",
-    "url": "https://tourreilles.com/en/notebook/pourquoi-un-site-web-d-artiste",
-    "source": "Hacker News",
-    "published_at": "2026-12-10T19:40:09Z",
-    "description": "134 points · 69 comments on Hacker News.",
+    "title": "コンテキストスイッチとの戦い",
+    "url": "https://zenn.dev/s_yoshida/articles/context-switch-battle",
+    "source": "Zenn",
+    "published_at": "2026-12-11T21:10:15Z",
+    "description": "この記事はGENDA Advent Calendar 2026の12日目の記事です。5分ほどで読めます。 今年新卒でGENDAに入社したエンジニアの吉田です。アドカレ前夜に夏休みの宿題を思い出しながらセコセコ書いてます。 普段の開発では、Claude Codeのセッションを複数並列で動かしています。しかし、私は三角食べができないほどの直列人間なので、並列数が増えるにつれ、画面や作業を切り替えることに大きな負担を感じていました。 この記事では、その負担を減らすために開発環境をど",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 2.864954765462963
+    "rank_score": 3.255205288796297
+  },
+  {
+    "type": "article",
+    "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+    "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process",
+    "source": "Hacker News",
+    "published_at": "2026-12-11T18:09:45Z",
+    "description": "591 points · 355 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 2.2524275110185186
+  },
+  {
+    "type": "article",
+    "title": "Crush v1.0",
+    "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+    "source": "Hacker News",
+    "published_at": "2026-12-11T18:05:42Z",
+    "description": "242 points · 142 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 2.2299275110185186
+  },
+  {
+    "type": "article",
+    "title": "Lean is cool, but have you heard of Dafny?",
+    "url": "https://gavinray97.github.io/blog/lean-is-cool-but-have-you-heard-of-dafny",
+    "source": "Hacker News",
+    "published_at": "2026-12-11T17:42:32Z",
+    "description": "222 points · 62 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 2.1012238073148146
   }
 ]
