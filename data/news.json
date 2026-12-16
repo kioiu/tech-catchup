@@ -1,6 +1,17 @@
 [
   {
     "type": "article",
+    "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
+    "source": "GitHub Blog",
+    "published_at": "2026-12-15T16:00:00Z",
+    "description": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. \n The post  How GitHub Copilot Fusion can save energy on coding agent tasks  appeared",
+    "category": "AI",
+    "beginner_score": 10,
+    "rank_score": 102.13502672546296
+  },
+  {
+    "type": "article",
     "title": "Update on the May 2026 GitHub security incident",
     "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
     "source": "GitHub Blog",
@@ -89,6 +100,17 @@
   },
   {
     "type": "article",
+    "title": "人間のレビューに頼らずに、Python 4,000行を2週間で TypeScript に移植した",
+    "url": "https://zenn.dev/bita/articles/5b4537891fd9cb",
+    "source": "Zenn",
+    "published_at": "2026-12-16T03:35:27Z",
+    "description": "この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されているものがありました。人間のレビューに頼らずにPythonで書かれたAPIサーバー",
+    "category": "Web",
+    "beginner_score": 9,
+    "rank_score": 95.99863783657408
+  },
+  {
+    "type": "article",
     "title": "GitHub availability report: November 2026",
     "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026",
     "source": "GitHub Blog",
@@ -111,17 +133,6 @@
   },
   {
     "type": "article",
-    "title": "Art of play in the age of AI",
-    "url": "https://blog.github.com/news-insights/company-news/art-of-play-in-the-age-of-ai",
-    "source": "GitHub Blog",
-    "published_at": "2026-11-25T16:00:00Z",
-    "description": "Now that code ships faster than ever, you have more time to spend on projects just for the fun of it. Here’s what we can learn through that process as developers. \n The post  Art of play in the age of AI  appeared first on  The GitHub Blog ",
-    "category": "AI",
-    "beginner_score": 9,
-    "rank_score": 90.0
-  },
-  {
-    "type": "article",
     "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
     "url": "https://blog.cloudflare.com/introducing-cloud-workload-security",
     "source": "Cloudflare Blog",
@@ -133,14 +144,14 @@
   },
   {
     "type": "article",
-    "title": "GitHubの設定画面をポチポチする生活から卒業する",
-    "url": "https://zenn.dev/tmknom/articles/repository-configurator",
+    "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
+    "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
     "source": "Zenn",
-    "published_at": "2026-12-14T02:52:59Z",
-    "description": "リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライチェーン攻撃などが相次いでおり、GitHubもその対策にさまざまなセキュリティ機",
-    "category": "Tools",
-    "beginner_score": 7,
-    "rank_score": 70.0
+    "published_at": "2026-12-15T14:22:59Z",
+    "description": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、Web アプリを作った経験がある人です。LLM の呼び出し方そのものより、「LLM ",
+    "category": "AI",
+    "beginner_score": 6,
+    "rank_score": 61.59604524398148
   },
   {
     "type": "article",
@@ -177,47 +188,14 @@
   },
   {
     "type": "article",
-    "title": "Perplexity: The Browser in the Agent API",
-    "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+    "title": "I figured out how to handle cell phones in my classroom",
+    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T15:13:59Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 5,
-    "rank_score": 57.872815384907405
-  },
-  {
-    "type": "article",
-    "title": "Polish Diacritics: How To?",
-    "url": "https://www.twardoch.com/download/polishhowto/index.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T09:21:01Z",
+    "published_at": "2026-12-16T04:54:00Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 5,
-    "rank_score": 50.0
-  },
-  {
-    "type": "article",
-    "title": "How to get P-384 certificates from Let's Encrypt",
-    "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-11T15:14:40Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 5,
-    "rank_score": 50.0
-  },
-  {
-    "type": "article",
-    "title": "人類とAIにuseEffectは早すぎたのでLintで禁止した",
-    "url": "https://zenn.dev/microcms/articles/b46c5028f73452",
-    "source": "Zenn",
-    "published_at": "2026-12-10T07:27:28Z",
-    "description": "弊社が開発しているmicroCMSというプロダクトでは、管理画面にReactを使用しています。 このReactにはuseEffectというAPIがありますが、うまく扱うためには絶妙な判断を要し、Reactの習熟度を測るためにも使えるほど扱いが難しいAPIです。 このAIエージェント全盛の時代に、人間にとってもAIエージェントにとっても扱いが難しいuseEffectを、レビューや心がけで正しく使わせるのではなく、機械的に使用を禁止するようにしました。 この記事ではその取り組みの",
-    "category": "AI",
-    "beginner_score": 5,
-    "rank_score": 50.0
+    "rank_score": 56.43502672546296
   },
   {
     "type": "article",
@@ -251,6 +229,17 @@
     "category": "AI",
     "beginner_score": 5,
     "rank_score": 50.0
+  },
+  {
+    "type": "article",
+    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
+    "url": "https://www.health100.com/phr_privacy_policy",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-15T20:48:44Z",
+    "description": "Comments",
+    "category": "Security",
+    "beginner_score": 4,
+    "rank_score": 43.739100799537034
   },
   {
     "type": "article",
@@ -331,25 +320,14 @@
   },
   {
     "type": "article",
-    "title": "Playwright で操作マニュアルを自動生成する (2/3) — 実装編：1 つの内容定義からヘルプ・Markdown・画像を作る",
-    "url": "https://zenn.dev/motowo/articles/playwright-manual-auto-generation-2",
+    "title": "E2EをAIに丸投げする前の整備",
+    "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
     "source": "Zenn",
-    "published_at": "2026-12-14T23:05:50Z",
-    "description": "画面の文言を 1 か所変えると、アプリ内ヘルプと手順書と画像の 3 か所が古くなります。この回では、TypeScript の内容定義を 1 つだけ書き、そこからアプリ内ヘルプ・Markdown の手順書・赤枠と番号の付いたスクリーンショットの 3 つを作ります。撮影したい画面の状態は URL で再現し、Playwright で撮って注釈（赤枠と番号）を重ねます。公式の toHaveScreenshot() で足りる範囲と、自前の差分判定にした理由も比べます。 第 1 回では、",
-    "category": "Web",
+    "published_at": "2026-12-16T03:00:06Z",
+    "description": "この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケースにSQLを直接書かない」「ページオブジェクトの中で無条件に画面遷移しない」「待機",
+    "category": "AI",
     "beginner_score": 3,
-    "rank_score": 32.4942042737963
-  },
-  {
-    "type": "article",
-    "title": "ID管理基盤とパスキー認証の2つの実装パターン ― Restore Credentials対応を考える",
-    "url": "https://zenn.dev/mixi/articles/fca5c82114039e",
-    "source": "Zenn",
-    "published_at": "2026-12-14T02:57:04Z",
-    "description": "ritouです。 前回の記事はDigital Identity技術勉強会 #iddance Advent Calendar 2026の記事として書きました。 おかげさまで枠が埋まっているので、今回の記事は会社の方のアドカレに参加します。 前回は、Restore CredentialsとパスキーがWebAuthnという共通のプロトコル基盤を持ち、サーバー側の登録・認証エンドポイントを共有できることを確認しました。 今回は視点を広げ、ID管理基盤との接続方法という観点からアーキテ",
-    "category": "Security",
-    "beginner_score": 3,
-    "rank_score": 30.0
+    "rank_score": 35.802248947685186
   },
   {
     "type": "article",
@@ -375,47 +353,146 @@
   },
   {
     "type": "article",
-    "title": "There's a difference between a programmer and vibecoder",
-    "url": "https://blog.404oops.com/theres-a-difference-between-a-programmer-and-vibecoder",
+    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T15:02:28Z",
+    "published_at": "2026-12-16T09:09:48Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.808833903425924
+    "rank_score": 27.856137836574074
   },
   {
     "type": "article",
-    "title": "This Weight Does Not Spark Joy",
-    "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy",
+    "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+    "url": "https://sparkyniner.github.io/undertone",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T14:54:02Z",
+    "published_at": "2026-12-16T04:43:43Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.761982051574073
+    "rank_score": 26.377897095833333
   },
   {
     "type": "article",
-    "title": "Principles of Loop Engineering",
-    "url": "https://jonathannen.com/principles-of-loop-engineering",
+    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+    "url": "https://github.com/yazinsai/localgpt",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T11:35:41Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 26.66003760712963
-  },
-  {
-    "type": "article",
-    "title": "The Xserve Raid Battery Module Has an iBook G3 Battery Inside",
-    "url": "https://www.jeffgeerling.com/blog/2026/xserve-raid-battery-module-ibook-battery",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T11:12:29Z",
+    "published_at": "2026-12-16T04:35:52Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 26.53114871824074
+    "rank_score": 26.33428598472222
+  },
+  {
+    "type": "article",
+    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T03:48:24Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.07058228101852
+  },
+  {
+    "type": "article",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T03:26:39Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 25.949748947685187
+  },
+  {
+    "type": "article",
+    "title": "Way faster lossless compression with LLMs",
+    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T01:42:12Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 25.369471169907406
+  },
+  {
+    "type": "article",
+    "title": "We call upon Congress to protect open source and open-weight A.I.",
+    "url": "https://openintelligence.foundation/protect-open-models",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T00:36:57Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.00697116990741
+  },
+  {
+    "type": "article",
+    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T00:26:59Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.951600799537037
+  },
+  {
+    "type": "article",
+    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T00:03:43Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.822341540277776
+  },
+  {
+    "type": "article",
+    "title": "Gemini Decision 2",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-15T22:07:20Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.175767466203702
+  },
+  {
+    "type": "article",
+    "title": "OpenPilot 1.0",
+    "url": "https://blog.comma.ai/openpilot1.0",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-15T19:14:36Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 23.216137836574074
+  },
+  {
+    "type": "article",
+    "title": "Researcher releases iOS zero-day after no response from Apple",
+    "url": "https://github.com/lostfnm/hotd0g",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-15T16:03:32Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 22.15465635509259
+  },
+  {
+    "type": "article",
+    "title": "Go Contributions in the LLM Era",
+    "url": "https://go.dev/blog/llm-era",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-15T14:53:47Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 21.76715635509259
   },
   {
     "type": "article",
@@ -426,157 +503,25 @@
     "description": "皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを判断しやすくなります。 というわけで、useEffect の使いどころを、外部シ",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.35827834787037
+    "rank_score": 20.364841540277776
   },
   {
     "type": "article",
-    "title": "Kill Your Darlings: Your Network Edge Needs to Go",
-    "url": "https://taggart-tech.com/edge",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T01:44:10Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.373833903425925
-  },
-  {
-    "type": "article",
-    "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
-    "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T00:41:50Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.02753760712963
-  },
-  {
-    "type": "article",
-    "title": "Unauthorized access to the information system of France's Ministry of Finance",
-    "url": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T21:12:33Z",
-    "description": "Comments",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 21.864852421944445
-  },
-  {
-    "type": "article",
-    "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
-    "url": "https://github.com/ds-kimi/keytremor",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T20:43:21Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.702630199722222
-  },
-  {
-    "type": "article",
-    "title": "Technical Review at Oxide",
-    "url": "https://rfd.shared.oxide.computer/rfd/0801",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T19:25:33Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.2704079775
-  },
-  {
-    "type": "article",
-    "title": "I got hacked and now treat local security with more care",
-    "url": "https://mrlokans.work/posts/towards-a-more-secure-local-environment",
-    "source": "Hacker News",
-    "published_at": "2026-12-14T19:14:50Z",
-    "description": "384 points · 168 comments on Hacker News.",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 21.210870940462964
-  },
-  {
-    "type": "article",
-    "title": "Skydive",
-    "url": "https://openai.com/index/meet-skydive",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T19:02:44Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.14364871824074
-  },
-  {
-    "type": "article",
-    "title": "No home",
-    "url": "https://ethanmarcotte.com/wrote/no-home",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T18:15:13Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.87966723675926
-  },
-  {
-    "type": "article",
-    "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
-    "url": "https://www.lighthousereports.com/investigation/hidden-exploits",
-    "source": "Hacker News",
-    "published_at": "2026-12-14T17:30:31Z",
-    "description": "288 points · 29 comments on Hacker News.",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 20.631333903425926
-  },
-  {
-    "type": "article",
-    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
-    "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-12-14T17:16:25Z",
-    "description": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
+    "url": "https://zenn.dev/bun913/articles/9c90507338f432",
+    "source": "Zenn",
+    "published_at": "2026-12-15T09:51:25Z",
+    "description": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 個人的に、最近は特に、テストだけにフォーカスするのではなく、信頼性やセキュリティ、コード品質といった広い意味で品質を捉えて、推進していける人になりたいと思っています。 ",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 20.553000570092593
+    "rank_score": 20.087341540277777
   },
   {
     "type": "article",
-    "title": "Gemini Agent",
-    "url": "https://gemini.google/overview/agent",
+    "title": "New Number Theory Results",
+    "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T17:12:31Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.531333903425928
-  },
-  {
-    "type": "article",
-    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
-    "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
-    "source": "AWS Blog",
-    "published_at": "2026-12-14T16:30:02Z",
-    "description": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.295315384907408
-  },
-  {
-    "type": "article",
-    "title": "Wisdom, believed to be the oldest wild bird, spotted on Hawaiian island",
-    "url": "https://apnews.com/article/albatross-oldest-bird-hawaiian-islands-646731ead82f0d3abb03ade0481284b4",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-12T21:46:23Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "DeepSeek-v4.1-Flash-1214",
-    "url": "https://api-docs.deepseek.com/zh-cn/updates",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T12:40:17Z",
+    "published_at": "2026-12-13T19:37:06Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -584,10 +529,10 @@
   },
   {
     "type": "article",
-    "title": "\"Christmascene\": A Christmas tree illuminated by quantum physics",
-    "url": "https://www.admin.ch/en/newnsb/zxLuwCDmpUy5",
+    "title": "Myths of Maths: The Golden Ratio",
+    "url": "https://plus.maths.org/myths-maths-golden-ratio",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-12T16:13:28Z",
+    "published_at": "2026-12-13T07:04:43Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -595,10 +540,10 @@
   },
   {
     "type": "article",
-    "title": "Mecari – Japanese pronunciation and pitch accent predictor",
-    "url": "https://google.github.io/mecari",
+    "title": "The 'magical' Shell history: Atuin",
+    "url": "https://swissmakers.ch/en/shell-history-atuin",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-12T14:41:20Z",
+    "published_at": "2026-12-15T02:48:19Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -606,10 +551,21 @@
   },
   {
     "type": "article",
-    "title": "HashiCorp HCP Terraform is still down after the weekend",
-    "url": "https://status.hashicorp.com",
+    "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
+    "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-14T12:58:59Z",
+    "published_at": "2026-12-12T21:38:17Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "A one-instruction set computer (OISC)",
+    "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-12T18:54:38Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -628,11 +584,22 @@
   },
   {
     "type": "article",
+    "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+    "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-14T17:16:25Z",
+    "description": "AI-driven attacks now move in minutes. We’ve updated our agreements, including to clarify how we power real-time defenses while keeping our customer privacy commitments intact.",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
     "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
     "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium",
     "source": "Cloudflare Blog",
     "published_at": "2026-12-10T10:00:00Z",
-    "description": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the",
+    "description": "On January 9, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the",
     "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
@@ -733,6 +700,17 @@
     "published_at": "2026-11-19T14:00:00Z",
     "description": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
     "category": "Cloud",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "AWS Ops Agent for FinOps (preview): Analyze costs across your organization in AWS Organizations and ask cost questions from AWS Ops Agent",
+    "url": "https://aws.amazon.com/blogs/aws/aws-ops-agent-for-finops-preview-analyze-costs-across-your-organization-in-aws-organizations-and-ask-cost-questions-from-aws-ops-agent",
+    "source": "AWS Blog",
+    "published_at": "2026-12-14T16:30:02Z",
+    "description": "Analyze costs across AWS Organizations, ask natural language questions about resource-level cost data in Billing and Cost Management Data Hub, and let engineers check costs from AWS Ops Agent.",
+    "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -859,24 +837,46 @@
   },
   {
     "type": "article",
-    "title": "新卒でQAチームに配属されQAリードを任されたことで得られた学びと成長",
-    "url": "https://zenn.dev/wn_engineering/articles/860ac6c7c92239",
-    "source": "Zenn",
-    "published_at": "2026-12-15T04:00:06Z",
-    "description": "この記事は「ウェルスナビ アドベントカレンダー2026」の記事です こんにちは！！今年、2026年にウェルスナビに新卒で入社したQAエンジニアの高良です！ 配属されてから10月頭までは、ウェルスナビのコアサービスや、おつりで資産運用を行う「マメタス」といった既存サービスのテスト実施やテスト設計を担当してきました。 そして、現在は新規プロダクトのQAリードをしています。 本記事ではそんな私が、この半年間でどのような学びと成長を得られたのかをご紹介します。 「コード書くの？テスタ",
-    "category": "Other",
+    "title": "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
+    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+    "source": "Hacker News",
+    "published_at": "2026-12-16T09:15:56Z",
+    "description": "5 points · 1 comments on Hacker News.",
+    "category": "Development",
     "beginner_score": 0,
-    "rank_score": 4.129019088611111
+    "rank_score": 7.890211910648148
   },
   {
     "type": "article",
-    "title": "プレゼンテーションの自己紹介に意図を持たせる",
-    "url": "https://zenn.dev/knowledgework/articles/cdca056bf193c0",
+    "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
+    "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
     "source": "Zenn",
-    "published_at": "2026-12-15T03:00:09Z",
-    "description": "こんにちは。ナレッジワークの munetoshi です。 この記事は KNOWLEDGE WORK Advent Calendar 2026 の 12/15 の記事です。 この記事では、技術カンファレンスのプレゼンテーションにおける「自己紹介スライド」の作り方について、私なりの考えを述べていきます。 自己紹介のスライドは、タイトルページの次、つまり 2 ページ目に置くのが典型的です。しかし、典型に沿う場合でも「なぜそうするのか」の目的を意識することは重要です。場合によっては、",
+    "published_at": "2026-12-16T01:19:45Z",
+    "description": "こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかったのだが、今年は春先から始まったプロジェクトを回すには心が慌ただしすぎて、セルフマ",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 3.7959635330555552
+    "rank_score": 5.244748947685186
+  },
+  {
+    "type": "article",
+    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
+    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+    "source": "Hacker News",
+    "published_at": "2026-12-16T01:02:34Z",
+    "description": "66 points · 61 comments on Hacker News.",
+    "category": "AI",
+    "beginner_score": 0,
+    "rank_score": 5.149285984722222
+  },
+  {
+    "type": "article",
+    "title": "Enveda CASMI 2026 参加記録",
+    "url": "https://zenn.dev/dalab/articles/5bde541ee04715",
+    "source": "Zenn",
+    "published_at": "2026-12-15T23:22:14Z",
+    "description": "データアナリティクスラボ株式会社の森岡です。 今回、Kaggleの「Enveda CASMI 2026 - Molecule ID From Mass Spectra」（以下、CASMIコンペ）にチームで参加しました。最終結果は7,424チーム中5,167位でした。 コンペ中、私が気になっていたのは、公開ノートブックの改善はどこまで未知の分子にも通用するのかということです。 公開スコアを頼りに予測を調整し続けると、過学習するのではないか。そう考えて、自分の解法では細かな予測調",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 4.591878577314815
   }
 ]
