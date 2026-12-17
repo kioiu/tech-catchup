@@ -1,6 +1,17 @@
 [
   {
     "type": "article",
+    "title": "How to use evals to make GitHub Copilot more effective",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+    "source": "GitHub Blog",
+    "published_at": "2026-12-16T17:31:44Z",
+    "description": "This step-by-step guide will help you make and improve the skills you use every day. \n The post  How to use evals to make GitHub Copilot more effective  appeared first on  The GitHub Blog .",
+    "category": "AI",
+    "beginner_score": 10,
+    "rank_score": 105.21397678981481
+  },
+  {
+    "type": "article",
     "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
     "source": "GitHub Blog",
@@ -8,7 +19,7 @@
     "description": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. \n The post  How GitHub Copilot Fusion can save energy on coding agent tasks  appeared",
     "category": "AI",
     "beginner_score": 10,
-    "rank_score": 102.13502672546296
+    "rank_score": 100.0
   },
   {
     "type": "article",
@@ -78,17 +89,6 @@
   },
   {
     "type": "article",
-    "title": "Private vulnerability reporting is reshaping open source security on GitHub",
-    "url": "https://blog.github.com/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github",
-    "source": "GitHub Blog",
-    "published_at": "2026-11-30T16:00:00Z",
-    "description": "More repositories are opening a private channel for vulnerability reports—and researchers are using it at record scale. Here’s what the data tells us about adoption, response times, advisory metadata, and the work ahead. \n The post  Private",
-    "category": "Security",
-    "beginner_score": 10,
-    "rank_score": 100.0
-  },
-  {
-    "type": "article",
     "title": "A beginner-friendly guide to view transitions in CSS",
     "url": "https://developer.mozilla.org/en-US/blog/view-transitions-beginner-guide",
     "source": "MDN",
@@ -107,7 +107,7 @@
     "description": "この記事は bitA Advent Calendar 2026 14日目の記事です。 私は有料ライブ・VOD配信やグッズ販売をしているウェブアプリのシステムを開発する業務に関わっています。新規機能はTypeScriptで実装されており、システム全体の大部分はTypeScriptで書かれているのですが、実装された配信チケットやグッズ販売の機能の中には、Pythonを用いてAPIサーバーが実装されているものがありました。人間のレビューに頼らずにPythonで書かれたAPIサーバー",
     "category": "Web",
     "beginner_score": 9,
-    "rank_score": 95.99863783657408
+    "rank_score": 90.56795827129629
   },
   {
     "type": "article",
@@ -144,6 +144,17 @@
   },
   {
     "type": "article",
+    "title": "GitHubの設定画面をポチポチする生活から卒業する",
+    "url": "https://zenn.dev/tmknom/articles/repository-configurator",
+    "source": "Zenn",
+    "published_at": "2026-12-14T02:52:59Z",
+    "description": "リポジトリ設定を宣言的に管理する「reco」というCLIツールを作ったので紹介します。 GitHubでリポジトリを作ると、最初にいろいろ設定します。たとえばマージ後のブランチ自動削除や、実行可能なアクションの制限などです。設定画面を開いてポチポチするだけですが、リポジトリを作るたびに同じことをしています。メンドクサイです。 さらにゲンナリするのが、GitHubの機能拡張への追従です。昨今はサプライチェーン攻撃などが相次いでおり、GitHubもその対策にさまざまなセキュリティ機",
+    "category": "Tools",
+    "beginner_score": 7,
+    "rank_score": 70.0
+  },
+  {
+    "type": "article",
     "title": "ローカルLLMでメールから予定を取り出すアプリを作りながら学んだこと",
     "url": "https://zenn.dev/972697325291316/articles/ce108d386849af",
     "source": "Zenn",
@@ -151,7 +162,7 @@
     "description": "メールの文面から予定を取り出し、自作のカレンダーで管理するアプリを、ローカルの LLM（Ollama）だけで作りました。この記事では、アプリの紹介と、作りながら学んだことをまとめます。 コードは GitLab で公開しています（MIT ライセンス）：llm_app_schedule_assistant 対象は、LLM を API で呼ぶ基本（チャット、構造化出力、ツール呼び出し）は知っていて、Web アプリを作った経験がある人です。LLM の呼び出し方そのものより、「LLM ",
     "category": "AI",
     "beginner_score": 6,
-    "rank_score": 61.59604524398148
+    "rank_score": 60.0
   },
   {
     "type": "article",
@@ -188,14 +199,14 @@
   },
   {
     "type": "article",
-    "title": "I figured out how to handle cell phones in my classroom",
-    "url": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+    "title": "Redis confirms breach: 8.4 MB of backups from 26 customer databases taken",
+    "url": "https://redis.io/blog/security-incident-redis-development-systems-122026",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T04:54:00Z",
+    "published_at": "2026-12-16T18:45:47Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 5,
-    "rank_score": 56.43502672546296
+    "rank_score": 55.6253656787037
   },
   {
     "type": "article",
@@ -232,14 +243,36 @@
   },
   {
     "type": "article",
-    "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-    "url": "https://www.health100.com/phr_privacy_policy",
+    "title": "Linux privilege escalation on every kernel from v4.20",
+    "url": "https://seclists.org/oss-sec/2026/q4/1214",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T20:48:44Z",
+    "published_at": "2026-12-17T00:04:32Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 4,
+    "rank_score": 47.39619901203704
+  },
+  {
+    "type": "article",
+    "title": "Upcoming Critical PHP Security Release",
+    "url": "https://www.php.net/archive/2026.php",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T19:56:01Z",
     "description": "Comments",
     "category": "Security",
     "beginner_score": 4,
-    "rank_score": 43.739100799537034
+    "rank_score": 46.01555086388889
+  },
+  {
+    "type": "article",
+    "title": "A year in milliseconds: 2026 Radar Year in Review",
+    "url": "https://blog.cloudflare.com/radar-2026-year-in-review",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-16T14:01:07Z",
+    "description": "Bots became the majority of HTML requests, a World Cup final moved global traffic, Starlink reached remote corners of the map, and the Internet got more secure. Here's what Cloudflare Radar saw in 2026.",
+    "category": "Cloud",
+    "beginner_score": 4,
+    "rank_score": 44.04388419722222
   },
   {
     "type": "article",
@@ -259,17 +292,6 @@
     "source": "Cloudflare Blog",
     "published_at": "2026-12-02T14:00:00Z",
     "description": "Varlock is joining Cloudflare to bring structured schema validation and security guardrails to environment variables. Together, we are building open standards to protect secrets across local development, production, and AI workflows.",
-    "category": "AI",
-    "beginner_score": 4,
-    "rank_score": 40.0
-  },
-  {
-    "type": "article",
-    "title": "How Cloudflare WAF helps protect against phpAfterShell and other critical PHP flaws",
-    "url": "https://blog.cloudflare.com/phpaftershell-waf-protection",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-11-20T20:00:45Z",
-    "description": "phpAfterShell is a critical flaw in PHP's default session handler that can lead to code execution. Cloudflare WAF blocks it for all customers, including Free plans, and adds new rules for other PHP flaws fixed in the same release.",
     "category": "AI",
     "beginner_score": 4,
     "rank_score": 40.0
@@ -320,6 +342,17 @@
   },
   {
     "type": "article",
+    "title": "So much crawling goes to waste. We looked at how to make it smarter.",
+    "url": "https://blog.cloudflare.com/crawler-waste-freshness",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-16T14:00:00Z",
+    "description": "About one in three crawler requests fetches something the crawler already has. Here's what we measured, why it happens, and what would help crawlers come back only when something has changed.",
+    "category": "Development",
+    "beginner_score": 3,
+    "rank_score": 34.03768049351852
+  },
+  {
+    "type": "article",
     "title": "E2EをAIに丸投げする前の整備",
     "url": "https://zenn.dev/levtech/articles/c022b2c9d5c019",
     "source": "Zenn",
@@ -327,7 +360,7 @@
     "description": "この記事は レバテック開発部 Advent Calendar 2026 16日目の記事です。 E2Eテストを書く量は増やしたい。AIに丸投げすれば増える。ただし、書かせたものを人が確かめ、テストが失敗したら人が直すのでは、丸投げしたことにならない。作り方の取り決めを、文書に書いて読んでもらうものから、守られていなければエラーとして出るものに移すしかない。 E2Eテストには規約がある。「テストケースにSQLを直接書かない」「ページオブジェクトの中で無条件に画面遷移しない」「待機",
     "category": "AI",
     "beginner_score": 3,
-    "rank_score": 35.802248947685186
+    "rank_score": 30.371569382407408
   },
   {
     "type": "article",
@@ -353,146 +386,212 @@
   },
   {
     "type": "article",
-    "title": "North Korea behind 83% of global crypto theft in 2026, report says",
-    "url": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775",
+    "title": "CU scientists discover first new land mammal from the US in 8 decades",
+    "url": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T09:09:48Z",
+    "published_at": "2026-12-16T23:45:36Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.856137836574074
+    "rank_score": 27.291013826851852
   },
   {
     "type": "article",
-    "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
-    "url": "https://sparkyniner.github.io/undertone",
+    "title": "Canada just passed privacy destroying Bill C-22, and companies are leaving",
+    "url": "https://news.ycombinator.com/item?id=50927980",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T04:43:43Z",
+    "published_at": "2026-12-16T23:44:46Z",
+    "description": "Comments",
+    "category": "Security",
+    "beginner_score": 2,
+    "rank_score": 27.286384197222223
+  },
+  {
+    "type": "article",
+    "title": "I don't want your goddamn Claude output",
+    "url": "https://news.ycombinator.com/item?id=50927814",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T23:28:40Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.377897095833333
+    "rank_score": 27.196939752777777
   },
   {
     "type": "article",
-    "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-    "url": "https://github.com/yazinsai/localgpt",
+    "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+    "url": "https://wisdomtable.ai",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T04:35:52Z",
+    "published_at": "2026-12-16T23:02:25Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 26.33428598472222
+    "rank_score": 27.051106419444444
   },
   {
     "type": "article",
-    "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
-    "url": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+    "title": "Muse Ember 1.1",
+    "url": "https://dev.meta.ai/models/muse-ember",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T03:48:24Z",
+    "published_at": "2026-12-16T20:31:53Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.07058228101852
+    "rank_score": 26.214810123148148
   },
   {
     "type": "article",
-    "title": "AI attack tools are making margin calls on tech debt",
-    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt",
+    "title": "Gemini Live 1 and Gemini Live Duplex 1",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T03:26:39Z",
+    "published_at": "2026-12-16T20:07:25Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.078884197222223
+  },
+  {
+    "type": "article",
+    "title": "Own Your Phone Initiative",
+    "url": "https://www.ownyourphone.org",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T19:58:25Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.028884197222222
+  },
+  {
+    "type": "article",
+    "title": "Xorg-Server 26.1.0",
+    "url": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T19:55:58Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.01527308611111
+  },
+  {
+    "type": "article",
+    "title": "同じ IAM ロールを使うエージェントを、IAM のエージェント ID で見分ける",
+    "url": "https://zenn.dev/exwzd/articles/20261217-iam-agent-identity-runtime",
+    "source": "Zenn",
+    "published_at": "2026-12-16T19:38:54Z",
+    "description": "CTO 室の伊賀です。 この記事は生成 AI と一緒に作成しています。記事全体の構成と書き方の方針は筆者が決め、検証環境の構築、検証の実行、文章の下書きと推敲に生成 AI を使いました。検証結果と本文の内容は筆者が確認し、加筆や修正も筆者の判断で行っています。 この記事は Japan AWS Top Engineers Advent Calendar 2026 の 17 日目の記事です。 Amazon Bedrock AgentCore Runtime はエージェントのコード",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 25.920458271296297
+  },
+  {
+    "type": "article",
+    "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+    "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T19:19:40Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.813606419444444
+  },
+  {
+    "type": "article",
+    "title": "Further theorems beyond the 41 dropped by Alpöge–Anon–Claude",
+    "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T19:15:05Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.78814345648148
+  },
+  {
+    "type": "article",
+    "title": "The end of Anna's Archive",
+    "url": "https://annas-archive.gl",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T18:58:40Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.696939752777777
+  },
+  {
+    "type": "article",
+    "title": "AI undermines decades of research on effective problem solving",
+    "url": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T16:23:17Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 25.949748947685187
+    "rank_score": 24.833699012037037
   },
   {
     "type": "article",
-    "title": "Way faster lossless compression with LLMs",
-    "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+    "title": "Gemini Titanium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T01:42:12Z",
+    "published_at": "2026-12-16T16:03:28Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.723606419444444
+  },
+  {
+    "type": "article",
+    "title": "What's using all my System Data on iOS?",
+    "url": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T16:00:10Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.705273086111113
+  },
+  {
+    "type": "article",
+    "title": "Opensky – Open-source alternative to OpenAI Skydive",
+    "url": "https://github.com/saadkamal/opensky",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T15:19:06Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 25.369471169907406
+    "rank_score": 24.477124937962962
   },
   {
     "type": "article",
-    "title": "We call upon Congress to protect open source and open-weight A.I.",
-    "url": "https://openintelligence.foundation/protect-open-models",
+    "title": "Micron and Apple expand partnership with American-made memory",
+    "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T00:36:57Z",
+    "published_at": "2026-12-16T14:29:14Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.00697116990741
+    "rank_score": 24.200087900925926
   },
   {
     "type": "article",
-    "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-    "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T00:26:59Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.951600799537037
-  },
-  {
-    "type": "article",
-    "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-    "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T00:03:43Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.822341540277776
-  },
-  {
-    "type": "article",
-    "title": "Gemini Decision 2",
-    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T22:07:20Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.175767466203702
-  },
-  {
-    "type": "article",
-    "title": "OpenPilot 1.0",
-    "url": "https://blog.comma.ai/openpilot1.0",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T19:14:36Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.216137836574074
-  },
-  {
-    "type": "article",
-    "title": "Researcher releases iOS zero-day after no response from Apple",
-    "url": "https://github.com/lostfnm/hotd0g",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T16:03:32Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 22.15465635509259
-  },
-  {
-    "type": "article",
-    "title": "Go Contributions in the LLM Era",
-    "url": "https://go.dev/blog/llm-era",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T14:53:47Z",
-    "description": "Comments",
+    "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
+    "url": "https://blog.cloudflare.com/oidc-workers-bindings",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-16T14:00:00Z",
+    "description": "Authenticate Workers to AWS, Google Cloud, Anthropic, and OpenAI with zero static keys, and without exposing OIDC JWTs or short-lived access tokens to your code, logs, or dependencies.",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 21.76715635509259
+    "rank_score": 24.03768049351852
+  },
+  {
+    "type": "article",
+    "title": "What Is Entropy? A Measure of Just How Little We Know",
+    "url": "https://www.quantamagazine.org/what-is-entropy-a-measure-of-just-how-little-we-really-know-20241213",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-13T08:16:41Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
   },
   {
     "type": "article",
@@ -501,72 +600,6 @@
     "source": "Zenn",
     "published_at": "2026-12-15T10:41:22Z",
     "description": "皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを判断しやすくなります。 というわけで、useEffect の使いどころを、外部シ",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.364841540277776
-  },
-  {
-    "type": "article",
-    "title": "衝動で受けたアジャイルテスター試験から学んだ、AI時代にも大切にしたい考え方",
-    "url": "https://zenn.dev/bun913/articles/9c90507338f432",
-    "source": "Zenn",
-    "published_at": "2026-12-15T09:51:25Z",
-    "description": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 個人的に、最近は特に、テストだけにフォーカスするのではなく、信頼性やセキュリティ、コード品質といった広い意味で品質を捉えて、推進していける人になりたいと思っています。 ",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.087341540277777
-  },
-  {
-    "type": "article",
-    "title": "New Number Theory Results",
-    "url": "https://johncarlosbaez.wordpress.com/2026/12/13/new-number-theory-results",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-13T19:37:06Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Myths of Maths: The Golden Ratio",
-    "url": "https://plus.maths.org/myths-maths-golden-ratio",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-13T07:04:43Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "The 'magical' Shell history: Atuin",
-    "url": "https://swissmakers.ch/en/shell-history-atuin",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-15T02:48:19Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Al Leong, 'Most Killed Man in Hollywood,' Dies at 74",
-    "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/12/al-leong-lethal-weapon-death/93209494007",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-12T21:38:17Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "A one-instruction set computer (OISC)",
-    "url": "https://en.wikipedia.org/wiki/One-instruction_set_computer",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-12T18:54:38Z",
-    "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
     "rank_score": 20.0
@@ -678,28 +711,6 @@
     "published_at": "2026-11-20T20:24:38Z",
     "description": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
     "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "nginx2root: Five new nginx vulnerabilities, and how Cloudflare protects origins from the worst of them",
-    "url": "https://blog.cloudflare.com/nginx2root",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-11-20T01:58:29Z",
-    "description": "Five memory corruption bugs in nginx, called nginx2root, can let an unauthenticated attacker run code on a server. Here’s how they work, and why origins behind Cloudflare's proxy are shielded from the most serious of these bugs.",
-    "category": "Cloud",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Internet traffic and attacks during the 2026 U.S. midterm elections",
-    "url": "https://blog.cloudflare.com/internet-traffic-2026-us-election",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-11-19T14:00:00Z",
-    "description": "On November 3, 2026 U.S. voters headed to the polls. Here’s what Cloudflare data across more than 1,400 protected sites tells us about Election Day Internet traffic and cyberattacks.",
-    "category": "Cloud",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -837,46 +848,35 @@
   },
   {
     "type": "article",
-    "title": "Artificial Analysis DeepSeek score goes from 41 to 49 due to different harness",
-    "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+    "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+    "url": "https://www.pgbouncer.org/changelog.html",
     "source": "Hacker News",
-    "published_at": "2026-12-16T09:15:56Z",
-    "description": "5 points · 1 comments on Hacker News.",
-    "category": "Development",
+    "published_at": "2026-12-17T01:12:08Z",
+    "description": "5 points · 0 comments on Hacker News.",
+    "category": "Security",
     "beginner_score": 0,
-    "rank_score": 7.890211910648148
+    "rank_score": 7.771754567592592
   },
   {
     "type": "article",
-    "title": "『エンジニアのための自己管理入門』はいつか燃え尽きてしまうあなたのための一冊",
-    "url": "https://zenn.dev/levtech/articles/for-you-who-will-burn-out-someday",
-    "source": "Zenn",
-    "published_at": "2026-12-16T01:19:45Z",
-    "description": "こんにちは。レバテック開発部のもりたです。 『エンジニアのための自己管理入門』を読んでめっちゃよかったので、感想を書きます。Amazonの購入リンクはこちら。 書籍には出会うべきタイミングというのがあるんだけど、この書籍にふたたび出会えたのは私にとって僥倖だった。 本書は今年の6月に発売され、発売日に私は買っていたものの、なんだか参考文献が多すぎるなとか思って読むのをやめていた。本当は読みたかったのだが、今年は春先から始まったプロジェクトを回すには心が慌ただしすぎて、セルフマ",
+    "title": "Canada's Bill C-22 has received royal assent",
+    "url": "https://www.parl.ca/legisinfo/en/bill/45-1/c-22",
+    "source": "Hacker News",
+    "published_at": "2026-12-16T23:47:06Z",
+    "description": "38 points · 6 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 5.244748947685186
+    "rank_score": 7.299347160185185
   },
   {
     "type": "article",
-    "title": "Can AI models think creatively? Scientists fed them fake universes to find out",
-    "url": "https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out",
+    "title": "ClickHouse: Add the `KDB` table engine and the `kdb` table function",
+    "url": "https://github.com/ClickHouse/ClickHouse/pull/140426",
     "source": "Hacker News",
-    "published_at": "2026-12-16T01:02:34Z",
-    "description": "66 points · 61 comments on Hacker News.",
-    "category": "AI",
+    "published_at": "2026-12-16T19:34:37Z",
+    "description": "43 points · 22 comments on Hacker News.",
+    "category": "Tools",
     "beginner_score": 0,
-    "rank_score": 5.149285984722222
-  },
-  {
-    "type": "article",
-    "title": "Enveda CASMI 2026 参加記録",
-    "url": "https://zenn.dev/dalab/articles/5bde541ee04715",
-    "source": "Zenn",
-    "published_at": "2026-12-15T23:22:14Z",
-    "description": "データアナリティクスラボ株式会社の森岡です。 今回、Kaggleの「Enveda CASMI 2026 - Molecule ID From Mass Spectra」（以下、CASMIコンペ）にチームで参加しました。最終結果は7,424チーム中5,167位でした。 コンペ中、私が気になっていたのは、公開ノートブックの改善はどこまで未知の分子にも通用するのかということです。 公開スコアを頼りに予測を調整し続けると、過学習するのではないか。そう考えて、自分の解法では細かな予測調",
-    "category": "Other",
-    "beginner_score": 0,
-    "rank_score": 4.591878577314815
+    "rank_score": 5.896661975000001
   }
 ]
