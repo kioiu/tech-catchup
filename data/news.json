@@ -1,6 +1,17 @@
 [
   {
     "type": "article",
+    "title": "Adding custom CodeQL queries to Code Scanning",
+    "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning",
+    "source": "GitHub Blog",
+    "published_at": "2026-12-18T16:00:00Z",
+    "description": "Learn how to configure options in the advanced setup and add custom CodeQL queries. \n The post  Adding custom CodeQL queries to Code Scanning  appeared first on  The GitHub Blog .",
+    "category": "Security",
+    "beginner_score": 10,
+    "rank_score": 105.05373071416666
+  },
+  {
+    "type": "article",
     "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
     "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
     "source": "GitHub Blog",
@@ -8,7 +19,7 @@
     "description": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. \n The post  How GitHub Copilot Fusion picks a model, and ot",
     "category": "AI",
     "beginner_score": 10,
-    "rank_score": 107.54761535462963
+    "rank_score": 100.0
   },
   {
     "type": "article",
@@ -78,17 +89,6 @@
   },
   {
     "type": "article",
-    "title": "How do you build securely when AI is writing more of the code?",
-    "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code",
-    "source": "GitHub Blog",
-    "published_at": "2026-12-02T18:30:34Z",
-    "description": "AI writes more code, faster, but security still needs your judgment. See how GitHub combines static and AI-powered security analysis, right where you work. \n The post  How do you build securely when AI is writing more of the code?  appeared",
-    "category": "AI",
-    "beginner_score": 10,
-    "rank_score": 100.0
-  },
-  {
-    "type": "article",
     "title": "A beginner-friendly guide to view transitions in CSS",
     "url": "https://developer.mozilla.org/en-US/blog/view-transitions-beginner-guide",
     "source": "MDN",
@@ -100,6 +100,17 @@
   },
   {
     "type": "article",
+    "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+    "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T20:56:56Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 9,
+    "rank_score": 96.70336034379629
+  },
+  {
+    "type": "article",
     "title": "GitHub の新機能 PR artifacts を色々試してみた",
     "url": "https://zenn.dev/peoplex_blog/articles/github-pr-artifacts",
     "source": "Zenn",
@@ -107,7 +118,7 @@
     "description": "PeopleX でプロダクト開発をしている Aki です🚀 GitHub の PR に、Markdown や HTML のページを添付できるようになりました。添付したページは PR の Artifacts タブにまとまって表示され、レビュアーに見せられます。2026年12月15日に公開プレビューとして始まりました。 私は普段、見た目を変える PR では本文にビフォーアフターのスクショを貼っています。今回、仕事の PR でビフォーアフターをスライダーで見比べられる HTML を",
     "category": "Web",
     "beginner_score": 9,
-    "rank_score": 90.32863387314815
+    "rank_score": 90.0
   },
   {
     "type": "article",
@@ -151,7 +162,7 @@
     "description": "Cloudflare から Workers 向けの OIDC Bindings（federated_credentials / oidc_tokens）が発表されました。 公式ブログのタイトルが「You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers」で、そのままなんですが「Worker 自身が見ないトークンなら漏洩させようがないよね」という話です。 Workers から A",
     "category": "AI",
     "beginner_score": 7,
-    "rank_score": 75.17391165092593
+    "rank_score": 70.0
   },
   {
     "type": "article",
@@ -221,6 +232,17 @@
   },
   {
     "type": "article",
+    "title": "GTA VI Now Playable at 30 FPS on Linux",
+    "url": "https://portwatch-vi.xyz",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T21:47:17Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 4,
+    "rank_score": 46.98308256601852
+  },
+  {
+    "type": "article",
     "title": "Cloudflare 公式 MCP サーバーを Claude につないで、不正アクセスの調査を一度の質問で済ませる",
     "url": "https://zenn.dev/nanasess/articles/cloudflare-mcp-claude",
     "source": "Zenn",
@@ -228,7 +250,7 @@
     "description": "この記事は Claude Code で執筆しています。 Cloudflare が公式に提供している MCP サーバー(https://mcp.cloudflare.com/mcp)を、Claude(claude.ai / Claude Desktop)につないでみました。 「example.net にはどんな不正アクセスが来ていますか?」と聞くだけで、Claude がセキュリティイベントを集計して分析してくれます。ダッシュボードの画面を何枚も行き来していた調査が、一度の質問で",
     "category": "AI",
     "beginner_score": 4,
-    "rank_score": 44.382800539814816
+    "rank_score": 40.0
   },
   {
     "type": "article",
@@ -309,25 +331,14 @@
   },
   {
     "type": "article",
-    "title": "CVE-2026-128988: PHP shell escaping bypass legacy charsets – command injection",
-    "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp",
-    "source": "Hacker News",
-    "published_at": "2026-12-17T14:22:02Z",
-    "description": "221 points · 89 comments on Hacker News.",
-    "category": "Security",
-    "beginner_score": 3,
-    "rank_score": 34.480207947222226
-  },
-  {
-    "type": "article",
-    "title": "Fly.io の Free plan で Nostr リレーを 24 時間 365 日動かし続ける",
-    "url": "https://zenn.dev/mattn/articles/64c542ce84e5db",
+    "title": "エンジニアのLean入門ガイド ─ AIが書いたコードの正しさを、どうやって確かめる？",
+    "url": "https://zenn.dev/karamage/books/bd6fad78f81c42",
     "source": "Zenn",
-    "published_at": "2026-12-17T05:46:12Z",
-    "description": "実は僕は以前、SQLite を使った Nostr リレーを 2 年間動かし続けていた事があります。Litestream で S3 にバックアップしていたのですが、データベースが 8GB 近くまで太ると、コンテナが再起動する度にフルリストアが走り、これに時間が掛かる様になりました。しかもリストアしたデータがよく欠損していました。古いレコードを消していけば済む話ではあるのですが、その頃はリレーに預けられたイベントを消すという踏ん切りがどうしても付きませんでした。結局、nostr-",
-    "category": "Development",
+    "published_at": "2026-12-18T08:40:17Z",
+    "description": "「Leanがすごいらしい」と聞いてLeanの公式サイトを開いたものの、数学記号や型理論の用語を見てあまりの敷居の高さにそっとタブを閉じた経験はないでしょうか。\n\n本書は、TypeScriptやRust、Goなどで普段開発しているエンジニアのためのLean 4入門書です。純粋数学や圏論の知識は前提にしません。\n\nLeanは、プログラミング言語であると同時に、書いた主張が正しいことを機械的に確かめる「定理証明支援系」でもあるツールです。\n\nエンジニア向けにLeanをひとことで言う",
+    "category": "AI",
     "beginner_score": 3,
-    "rank_score": 31.614467206481482
+    "rank_score": 32.6108603437963
   },
   {
     "type": "article",
@@ -338,7 +349,7 @@
     "description": "スマサテのSaaS版Webアプリケーションの開発を担当している望月です。 最近、RDBの内部構造を理解するために、Database Design and Implementation という書籍を参考にしながらRustでSimpleDBを自作しています。 今回は書籍の第3章に登場するFile Managerを実装する中で、特に面白いなと思ったファイルとブロックの関係について整理していきたいと思います。 SimpleDBでは、ファイルのどこからデータを読み込むのかを以下のように",
     "category": "Web",
     "beginner_score": 3,
-    "rank_score": 31.458541280555554
+    "rank_score": 30.0
   },
   {
     "type": "article",
@@ -349,7 +360,7 @@
     "description": "この記事はGo Advent Calendar 2026 17日目の記事です。 今年も残るところ2週間程度となりました。年末にやることといえば一年を振り返って来年の目標とかを考えることだと思います。 ということで、この記事では、今年一年によく使ったライブラリやツールをまとめ、使ってみた感想や来年以降も使っていきたいかということをまとめていこうと思います。 ためになるかは怪しいので休憩中の読み物として楽しんでください。 Go TypeScript Rust 多分去年もこんな感じ",
     "category": "Web",
     "beginner_score": 3,
-    "rank_score": 30.035485725
+    "rank_score": 30.0
   },
   {
     "type": "article",
@@ -397,242 +408,209 @@
   },
   {
     "type": "article",
-    "title": "Mathocalypse Tracker",
-    "url": "https://defensesindepth.bio/mathocalypse-tracker",
+    "title": "Three bugs in Anthropic's verified Rattle parser",
+    "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-18T00:33:39Z",
+    "published_at": "2026-12-18T23:17:24Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.878078317592593
+    "rank_score": 27.483730714166665
   },
   {
     "type": "article",
-    "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-    "url": "https://github.com/FedNazar/KittenRed",
+    "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+    "url": "https://arxiv.org/abs/2612.14168",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T22:46:15Z",
+    "published_at": "2026-12-18T23:14:46Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.281411650925925
+    "rank_score": 27.469101084537037
   },
   {
     "type": "article",
-    "title": "Pangram Bounty Claimed",
-    "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+    "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+    "url": "https://arxiv.org/abs/2612.28930",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T22:46:08Z",
+    "published_at": "2026-12-18T22:32:29Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 27.23419367712963
+  },
+  {
+    "type": "article",
+    "title": "Immich v4.0",
+    "url": "https://immich.app/blog/v4.0.0-release",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T21:51:46Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 27.007989973425925
+  },
+  {
+    "type": "article",
+    "title": "Muse Glimmer 1.5",
+    "url": "https://dev.meta.ai/models/muse-glimmer",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T21:24:54Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.858730714166665
+  },
+  {
+    "type": "article",
+    "title": "New versions of CockroachDB are going to be closed source",
+    "url": "https://www.cockroachlabs.com/blog/source-code-protection",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T20:50:26Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.667249232685187
+  },
+  {
+    "type": "article",
+    "title": "Bongo Cat",
+    "url": "https://bongo.cat",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T20:06:49Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.42493441787037
+  },
+  {
+    "type": "article",
+    "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+    "url": "https://github.com/V3sr/chonk.cpp",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T19:57:18Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.3720640475
+  },
+  {
+    "type": "article",
+    "title": "Anna's Archive Torrent Swarm Triage",
+    "url": "https://project-elyx.github.io/ATor",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T18:06:01Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.75382330675926
+  },
+  {
+    "type": "article",
+    "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+    "url": "https://github.com/emberian/swarmholler",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T18:04:36Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.74595293638889
+  },
+  {
+    "type": "article",
+    "title": "Gemini Helium",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T16:33:12Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.23817515861111
+  },
+  {
+    "type": "article",
+    "title": "Anthropic's Rattle Language",
+    "url": "https://github.com/anthropics/rattle",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T16:15:01Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.13715664009259
+  },
+  {
+    "type": "article",
+    "title": "GPT‑Live‑1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T16:04:39Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.0795640475
+  },
+  {
+    "type": "article",
+    "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
+    "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T14:57:47Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.70808256601852
+  },
+  {
+    "type": "article",
+    "title": "The Future of Libjpeg-Turbo",
+    "url": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T14:18:32Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.490027010462963
+  },
+  {
+    "type": "article",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "url": "https://hamel.dev/blog/posts/benchmarks",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-18T08:44:07Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 27.280763502777777
+    "rank_score": 22.632156640092592
   },
   {
     "type": "article",
-    "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
-    "url": "https://www.workatastartup.com/jobs/131519",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T21:00:10Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 26.692059799074073
-  },
-  {
-    "type": "article",
-    "title": "Keycloak authentication bypass/account takeover vulnerability",
-    "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T20:44:55Z",
-    "description": "Comments",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 26.60733757685185
-  },
-  {
-    "type": "article",
-    "title": "Magnolia, a free post-quantum CA operated in Europe",
-    "url": "https://blog.magnolia-ca.eu/hello",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T20:30:57Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 26.52974498425926
-  },
-  {
-    "type": "article",
-    "title": "Mojo v1.3.0",
-    "url": "https://mojolang.org/releases/v1.3.0",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T19:02:31Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 26.038448687962962
-  },
-  {
-    "type": "article",
-    "title": "Mistral 5 Nano and Flash",
-    "url": "https://mistral.ai/news/mistral-5",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T18:33:57Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 25.879744984259258
-  },
-  {
-    "type": "article",
-    "title": "1Password autofill leaked name, email and partial card numbers",
-    "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T17:43:42Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 25.600578317592593
-  },
-  {
-    "type": "article",
-    "title": "Go 1.28 Release Candidate is released",
-    "url": "https://go.dev/doc/go1.28",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T17:08:18Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 25.403911650925927
-  },
-  {
-    "type": "article",
-    "title": "Claude Conjectures",
-    "url": "https://www.anthropic.com/conjectures",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T17:05:34Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 25.388726465740742
-  },
-  {
-    "type": "article",
-    "title": "Goodbye Electron: Native desktop and web on Rune",
-    "url": "https://opencode.ai/changelog/v2.6.0",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T15:01:06Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.69724498425926
-  },
-  {
-    "type": "article",
-    "title": "Bill C-22's passage is a generational mistake",
-    "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T14:24:52Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.49594868796296
-  },
-  {
-    "type": "article",
-    "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-    "url": "https://news.ycombinator.com/item?id=50936177",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T14:24:41Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 24.494930169444444
-  },
-  {
-    "type": "article",
-    "title": "BX3D Engine for NES",
-    "url": "https://www.bxfoundry.com/bx3d",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T14:05:39Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.389189428703702
-  },
-  {
-    "type": "article",
-    "title": "UK House of Lords to be replaced with elected Senate",
-    "url": "https://www.bbc.co.uk/news/live/c6n4e8gd77yrt",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T12:12:01Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.757893132407407
-  },
-  {
-    "type": "article",
-    "title": "Unshredding the Epstein Files",
-    "url": "https://thijs.net/posts/epstein-files-unshredded",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T04:44:07Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.269559799074074
-  },
-  {
-    "type": "article",
-    "title": "Internet Friends",
-    "url": "https://xkcd.com/3338",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T18:53:47Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Google Search now forcing login after 30 results",
-    "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T00:17:40Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Superconductivity in high-pressure hydrides confirmed near the ice point",
-    "url": "https://www.mpic.de/6132695/superconductivity-in-high-pressure-hydrides",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-16T23:36:45Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "平成13年生まれの僕が、赤ちゃんの時にChatGPTを作るなら",
-    "url": "https://zenn.dev/bocek/articles/037e2b8c79b53c",
+    "title": "ECS Fargate の踏み台に移行した話",
+    "url": "https://zenn.dev/levtech/articles/99358abbdbb87f",
     "source": "Zenn",
-    "published_at": "2026-12-16T23:00:07Z",
-    "description": "この記事は 株式会社Bocek Advent Calendar 2026 の17日目の記事です。 僕は平成13年、西暦でいうと2001年生まれです。最近はClaude・Codexに任せきりで、自分でコードを書くことすら減りました。そんな中でふと、僕が赤ちゃんだった頃のエンジニアはどうやってWebサービスを作っていたんだろう、と気になりました。 そこで、2001年ごろの技術だけでChatGPTを作ってみることにしました。しかも今回は当時のLinuxを仮想マシンに入れて、当時のA",
+    "published_at": "2026-12-18T03:00:06Z",
+    "description": "この記事は レバテック開発部 Advent Calendar 2026 24日目の記事です。 SREチーム業務委託の丹羽です。 「AL2 のサポートが終わるけど、踏み台どうしよう...」 弊社では、アプリケーションの実行基盤として ECS をメインに使っています。ただ、踏み台のようにサービスの外側で開発や運用を支えるサーバーには、EC2 のまま残っているものがいくつかありました。 そこで今回は、Amazon Linux 2（AL2）のサポート終了をきっかけに、環境ごとに分かれ",
+    "category": "Development",
+    "beginner_score": 2,
+    "rank_score": 20.72095293638889
+  },
+  {
+    "type": "article",
+    "title": "Solution for Noita's eye messages puzzle",
+    "url": "https://github.com/Amon0x/noita-eyes",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T13:52:53Z",
+    "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
     "rank_score": 20.0
   },
   {
     "type": "article",
-    "title": "useEffect は経験則に頼らず「外部システムとのやり取りのパターン」に応じて使おう",
-    "url": "https://zenn.dev/calloc134/articles/react-side-effect-patterns",
-    "source": "Zenn",
-    "published_at": "2026-12-15T10:41:22Z",
-    "description": "皆さんこんにちは、かろっくです。 React を使っていて、useEffect の使いどころがいまいちわからないと思ったことはありませんか？ もしくは、「雰囲気で使ってるけど、どういうときに使うべきかを上手く解説できない」という人はいませんか？ それもそのはず、useEffect はそれ単体で覚えるよりも、react では 外部システムとのやり取りをどう書くかという観点で理解する方が、使いどころを判断しやすくなります。 というわけで、useEffect の使いどころを、外部シ",
+    "title": "DAWG – Generating transformer layers from scratch (interactive paper)",
+    "url": "https://galatheus-labs.github.io/dawg/paper/tutorial.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-16T16:23:24Z",
+    "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
     "rank_score": 20.0
@@ -744,17 +722,6 @@
     "published_at": "2026-11-23T14:00:00Z",
     "description": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
     "category": "Cloud",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "How Cloudflare WAF protects against ruby2shell (CVE-2026-132825)",
-    "url": "https://blog.cloudflare.com/ruby2shell-waf-protection",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-11-20T20:24:38Z",
-    "description": "ruby2shell lets attackers corrupt memory in default Rails and Sinatra apps without logging in. Cloudflare WAF blocks it for every customer, including Free plans. Upgrade Ruby now, and use the WAF to cover the gap.",
-    "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -878,5 +845,38 @@
     "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "AWS Weekly Roundup: Prime Day 2026 by the numbers, Claude Haiku 5.5, Amazon Nova 2.5 Sonic, and more (October 13, 2026)",
+    "url": "https://aws.amazon.com/blogs/aws/aws-weekly-roundup-prime-day-2026-by-the-numbers-claude-haiku-5-5-amazon-nova-2-5-sonic-and-more-october-13-2026",
+    "source": "AWS Blog",
+    "published_at": "2026-10-13T15:59:06Z",
+    "description": "Some numbers are hard to picture until you sit with them for a moment. Last week we published the Prime Day 2026 metrics, and the one that stuck with me is 2.3 quadrillion: the daily requests Amazon ElastiCache peaked at during the event. P",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+    "url": "https://subjective.work/blog/piskuit/en.html",
+    "source": "Hacker News",
+    "published_at": "2026-12-18T20:51:03Z",
+    "description": "29 points · 1 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 6.670675158611111
+  },
+  {
+    "type": "article",
+    "title": "M 7.1 – East of Hokkaido, Japan",
+    "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us7000u727/executive",
+    "source": "Hacker News",
+    "published_at": "2026-12-18T18:48:12Z",
+    "description": "150 points · 32 comments on Hacker News.",
+    "category": "AI",
+    "beginner_score": 0,
+    "rank_score": 5.988175158611111
   }
 ]
