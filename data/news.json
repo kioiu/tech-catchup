@@ -1,6 +1,17 @@
 [
   {
     "type": "article",
+    "title": "These are the Copilot skills GitHub employees use every day",
+    "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+    "source": "GitHub Blog",
+    "published_at": "2026-12-21T16:00:00Z",
+    "description": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. \n The post  These are the Copilot skills GitHub employees use every day  appeared first on  The GitHub Blog .",
+    "category": "AI",
+    "beginner_score": 10,
+    "rank_score": 104.39002081314814
+  },
+  {
+    "type": "article",
     "title": "複数プロジェクトを並行で回すときに意識していたこと",
     "url": "https://zenn.dev/edash_tech_blog/articles/5f6726b16ffd0c",
     "source": "Zenn",
@@ -78,28 +89,6 @@
   },
   {
     "type": "article",
-    "title": "Secure your repository in two minutes with gh secure",
-    "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-    "source": "GitHub Blog",
-    "published_at": "2026-12-08T20:06:26Z",
-    "description": "Meet gh secure, a free command line extension that turns on the core security settings for a public repository in one pass. \n The post  Secure your repository in two minutes with gh secure  appeared first on  The GitHub Blog .",
-    "category": "Security",
-    "beginner_score": 10,
-    "rank_score": 100.0
-  },
-  {
-    "type": "article",
-    "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-    "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-    "source": "GitHub Blog",
-    "published_at": "2026-12-07T16:54:29Z",
-    "description": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. \n The post  Copilot Fusion: #1 among ",
-    "category": "AI",
-    "beginner_score": 10,
-    "rank_score": 100.0
-  },
-  {
-    "type": "article",
     "title": "A beginner-friendly guide to view transitions in CSS",
     "url": "https://developer.mozilla.org/en-US/blog/view-transitions-beginner-guide",
     "source": "MDN",
@@ -144,14 +133,14 @@
   },
   {
     "type": "article",
-    "title": "TypeScript's new Content Mapper API is a big deal",
-    "url": "https://colinhacks.com/essays/typescript-content-mappers",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T07:48:49Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 8,
-    "rank_score": 82.39085839925926
+    "title": "AI-DLC 2.12 で複数リポジトリをチームで分担する",
+    "url": "https://zenn.dev/aws_japan/articles/aidlc-workflows-multirepo-kiro-cli",
+    "source": "Zenn",
+    "published_at": "2026-12-20T12:35:24Z",
+    "description": "本記事は個人の見解であり、所属する組織の公式見解ではありません。 こんにちは。アマゾン ウェブ サービス ジャパン合同会社でソリューションアーキテクトをしている川路です。 aidlc-workflows(AI-DLC)の 2.12.0(2026-12-09 リリース)で、複数のリポジトリにまたがる開発を、複数の人やチームで分担できるようになりました。Kiro CLI で動かし、1人で使う場合とチームで分担する場合の両方を試しました。チームでの分担は GitHub の Priv",
+    "category": "AI",
+    "beginner_score": 7,
+    "rank_score": 70.0
   },
   {
     "type": "article",
@@ -196,6 +185,28 @@
     "category": "Web",
     "beginner_score": 6,
     "rank_score": 60.0
+  },
+  {
+    "type": "article",
+    "title": "GNM – Google's new open-source 3D digital human head engine",
+    "url": "https://google.github.io/GNM",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-21T20:41:55Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 5,
+    "rank_score": 55.956224516851854
+  },
+  {
+    "type": "article",
+    "title": "Git 2.98",
+    "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-21T18:24:44Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 5,
+    "rank_score": 55.19409488722222
   },
   {
     "type": "article",
@@ -364,221 +375,221 @@
   },
   {
     "type": "article",
-    "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-    "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+    "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+    "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T23:18:37Z",
-    "description": "Comments",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 27.556413954814815
-  },
-  {
-    "type": "article",
-    "title": "Iskierka – programming language for synthetic data generation",
-    "url": "https://github.com/wojfil/iskierka",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T20:53:11Z",
+    "published_at": "2026-12-22T02:18:16Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.74845099185185
+    "rank_score": 27.824835627962962
   },
   {
     "type": "article",
-    "title": "I got a live feed of everyone's Gemini chat titles",
-    "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+    "title": "Kimi K3.2 Flash",
+    "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T19:52:05Z",
+    "published_at": "2026-12-22T02:10:43Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.409006547407408
+    "rank_score": 27.78289118351852
   },
   {
     "type": "article",
-    "title": "3FS: High Performance Distributed Filesystem",
-    "url": "https://github.com/deepseek-ai/3fs",
+    "title": "Show HN: 600-1200x realtime TTS, 0.7 MB. Distilled KokoroTTS",
+    "url": "https://mesmer.tools/free-tools/tts-generator",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T18:22:56Z",
+    "published_at": "2026-12-22T00:48:53Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.91372876962963
+    "rank_score": 27.32826155388889
   },
   {
     "type": "article",
-    "title": "A 17 year old macOS bug",
-    "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+    "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+    "url": "https://simonwillison.net/2026/Dec/21/claude-5-6",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T18:11:16Z",
+    "published_at": "2026-12-22T00:09:39Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.848913954814815
+    "rank_score": 27.110298590925925
   },
   {
     "type": "article",
-    "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-    "url": "https://luxir.org",
+    "title": "Opus 5.6 blocks any research in number theory and algebraic geometry",
+    "url": "https://twitter.com/littmath/status/2135122318204526837",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T17:54:24Z",
+    "published_at": "2026-12-21T23:59:00Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 27.05113192425926
+  },
+  {
+    "type": "article",
+    "title": "Apple Container (2025)",
+    "url": "https://github.com/apple/container",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-21T23:42:42Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 26.960576368703702
+  },
+  {
+    "type": "article",
+    "title": "Opus 5.6 can't write a tokenizer",
+    "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-21T23:34:20Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.755210251111112
+    "rank_score": 26.914094887222223
   },
   {
     "type": "article",
-    "title": "Lode Runner 2099 (now with online vs/coop play)",
-    "url": "https://loderunner2099.techpique.com",
+    "title": "IACR Board Statement on AI and the Future of Open Cryptographic Research",
+    "url": "https://iacr.org/policy/ai_statement.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T17:41:43Z",
+    "published_at": "2026-12-21T22:56:11Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 26.70215044277778
+  },
+  {
+    "type": "article",
+    "title": "macOS Golden Gate 27.3.1 Released",
+    "url": "https://support.apple.com/en-us/150285",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-21T20:56:46Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.68474728814815
+    "rank_score": 26.03872451685185
   },
   {
     "type": "article",
-    "title": "Ask HN: What are your predictions for 2027?",
-    "url": "https://news.ycombinator.com/item?id=50977627",
+    "title": "Don't cancel your subscriptions, open-source your traces",
+    "url": "https://www.jonat.li/writing/share-your-traces",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T15:06:01Z",
+    "published_at": "2026-12-21T20:45:25Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 24.819747288148147
+    "rank_score": 25.975668961296297
   },
   {
     "type": "article",
-    "title": "Block Anthropic traffic from your websites",
-    "url": "https://github.com/LEXUGE/robotic",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "url": "https://commontraces.org",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T12:37:23Z",
+    "published_at": "2026-12-21T19:52:37Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 25.682335627962964
+  },
+  {
+    "type": "article",
+    "title": "Opus 5.6 and Sonnet 5.6",
+    "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-21T19:36:02Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 23.99400654740741
+    "rank_score": 25.590205998333335
   },
   {
     "type": "article",
-    "title": "40C3 – Schedule Calendar",
-    "url": "https://fahrplan.events.ccc.de/congress/2026/fahrplan",
+    "title": "Nvidia and SpaceXSI Join the Frontier Model Forum",
+    "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T10:20:00Z",
+    "published_at": "2026-12-21T19:10:16Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 23.230765806666668
+    "rank_score": 25.447057850185185
   },
   {
     "type": "article",
-    "title": "Show HN: A web browser for going down rabbit holes",
-    "url": "https://news.ycombinator.com/item?id=50975131",
+    "title": "Google Antigravity on Android and iOS",
+    "url": "https://antigravity.google/blog/antigravity-mobile",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-20T09:50:06Z",
+    "published_at": "2026-12-21T17:48:14Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 23.064654695555554
+    "rank_score": 24.991317109444445
   },
   {
     "type": "article",
-    "title": "Mistral 5 Architecture Notes",
-    "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+    "title": "Pi Roam",
+    "url": "https://pi.dev/roam",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-18T14:51:24Z",
+    "published_at": "2026-12-21T17:05:56Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 20.0
+    "rank_score": 24.756317109444446
   },
   {
     "type": "article",
-    "title": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-    "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+    "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+    "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T14:00:17Z",
+    "published_at": "2026-12-21T15:50:02Z",
     "description": "Comments",
-    "category": "Web",
+    "category": "AI",
     "beginner_score": 2,
-    "rank_score": 20.0
+    "rank_score": 24.33465044277778
   },
   {
     "type": "article",
-    "title": "What Cosmic Ray Damage Does to Cameras in Space",
-    "url": "https://petapixel.com/2026/12/15/this-is-what-cosmic-ray-damage-does-to-cameras-in-space",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-18T13:48:10Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Show HN: Which way should your coffee lid hole point?",
-    "url": "https://suvakov.github.io/vibes/CoffeeCupNavigation/index.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-18T14:41:45Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "We Still Need to Memorise",
-    "url": "https://www.dcaulfield.com/memorisation-chatgpt",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-18T00:31:00Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Rome: Rise and Fall – A new C64 strategy game",
-    "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T15:51:17Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Skin-breathing in naked mole-rats",
-    "url": "https://royalsocietypublishing.org/rspb/article-media/484565/pdfviewer/6183380",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T16:59:19Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Show HN: Tiny Camera with Lidar and SLAM for drones and robots",
-    "url": "https://mightycamera.com/pro",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-17T17:41:40Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Ceph から学ぶストレージ入門",
-    "url": "https://zenn.dev/r4ynode/articles/ceph-storage-intro",
-    "source": "Zenn",
-    "published_at": "2026-12-19T12:00:05Z",
-    "description": "皆さんは普段、ストレージを使っているでしょうか。AWS なら、サーバにディスクを付けるなら EBS、複数のサーバでファイルを共有するなら EFS、ファイルを置いておくなら S3。どれも作ればすぐ使えて、ディスクが壊れたときや容量が足りなくなったときのことを、ほとんど気にせずに済みます。 その裏では、データを複製したり、壊れたところから復旧したり、データの配置を決めたりする仕事が動いています。今回は、クラウドが隠してくれているその中身を、もう少し詳しく見ていこうかなと思います。",
+    "title": "Introducing global rate limiting",
+    "url": "https://blog.cloudflare.com/global-rate-limiting",
+    "source": "Cloudflare Blog",
+    "published_at": "2026-12-21T14:00:00Z",
+    "description": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
     "category": "Cloud",
+    "beginner_score": 2,
+    "rank_score": 23.72335414648148
+  },
+  {
+    "type": "article",
+    "title": "OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-21T13:58:01Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 23.712335627962965
+  },
+  {
+    "type": "article",
+    "title": "How it works: time-based garbage collection triggering",
+    "url": "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-20T13:31:56Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "脆弱性対応を自律的に行うSecurity Factoryを構築する",
+    "url": "https://zenn.dev/ubie_dev/articles/38c9bbda6bac75",
+    "source": "Zenn",
+    "published_at": "2026-12-21T02:19:13Z",
+    "description": "Ubie CTO の @yukukotani です。 前回の記事では、Ubie が内製しているクラウドエージェント基盤 Remoco と、その上で動くエンジニアリングエージェント Uvin を紹介しました。 その記事の最後に、進行中のテーマのひとつとして挙げていたのが Security Factory です。現在は、2つのシステムを運用しています。 フロンティアモデルや無検閲モデルを利用して自律的に侵入テストを行うシステム 侵入テストや外部のアドバイザリで明らかになった脆弱性",
+    "category": "Security",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -678,17 +689,6 @@
     "published_at": "2026-12-03T12:13:29Z",
     "description": "Cloudflare spent almost a decade helping push the industry to post-quantum cryptography. Now that AI-accelerated research has made the move to post-quantum even more urgent we’ve moved our deadline to be fully post-quantum from 2029 to 2027",
     "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Probing DNS at Cloudflare",
-    "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare",
-    "source": "Cloudflare Blog",
-    "published_at": "2026-11-23T14:00:00Z",
-    "description": "At Cloudflare we’ve built tools to enable teams to extend our internal testing framework and build test tooling for networking protocols. This is the story of how this was used for DNS.",
-    "category": "Cloud",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -826,57 +826,57 @@
   },
   {
     "type": "article",
-    "title": "Unexpected goal drift during use of an internal model",
-    "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
+    "title": "Bike Around NYC",
+    "url": "https://bikenyc.netlify.app",
     "source": "Hacker News",
-    "published_at": "2026-12-20T23:00:07Z",
-    "description": "72 points · 54 comments on Hacker News.",
-    "category": "Development",
-    "beginner_score": 0,
-    "rank_score": 7.453636177037037
-  },
-  {
-    "type": "article",
-    "title": "Mixture-of-Loops Transformer",
-    "url": "https://arxiv.org/abs/2611.34923",
-    "source": "Hacker News",
-    "published_at": "2026-12-20T22:37:03Z",
-    "description": "5 points · 1 comments on Hacker News.",
+    "published_at": "2026-12-22T01:48:30Z",
+    "description": "6 points · 3 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 7.325488028888889
+    "rank_score": 7.659465257592593
   },
   {
     "type": "article",
-    "title": "An Unneccessary Number of Alphas",
-    "url": "https://thejpster.org.uk/blog/blog-2026-12-16",
+    "title": "The unreasonable effectiveness of affine transformations",
+    "url": "https://liorpachter.wordpress.com/2026/12/21/affine-transformations",
     "source": "Hacker News",
-    "published_at": "2026-12-20T21:04:16Z",
-    "description": "17 points · 1 comments on Hacker News.",
+    "published_at": "2026-12-21T22:14:26Z",
+    "description": "44 points · 9 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 6.8100250659259265
+    "rank_score": 6.470205998333333
   },
   {
     "type": "article",
-    "title": "What models do when humanity disappears",
-    "url": "https://octopus-os.si/experiments/silent-earth",
+    "title": "Lost John le Carré novella featuring George Smiley discovered in Oxford",
+    "url": "https://www.theguardian.com/books/2026/dec/10/lost-john-le-carre-novella-featuring-george-smiley-at-his-most-subtle-discovered-in-oxford",
     "source": "Hacker News",
-    "published_at": "2026-12-20T18:09:31Z",
-    "description": "78 points · 48 comments on Hacker News.",
+    "published_at": "2026-12-21T18:23:27Z",
+    "description": "110 points · 44 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 5.839191732592592
+    "rank_score": 5.186965257592592
   },
   {
     "type": "article",
-    "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-    "url": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
+    "title": "Darktable 5.8",
+    "url": "https://www.darktable.org/2026/12/darktable-5.8.0-released",
     "source": "Hacker News",
-    "published_at": "2026-12-20T16:57:50Z",
-    "description": "207 points · 70 comments on Hacker News.",
-    "category": "AI",
+    "published_at": "2026-12-21T14:25:54Z",
+    "description": "277 points · 69 comments on Hacker News.",
+    "category": "Other",
     "beginner_score": 0,
-    "rank_score": 5.440950991851852
+    "rank_score": 3.86724303537037
+  },
+  {
+    "type": "article",
+    "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "source": "Hacker News",
+    "published_at": "2026-12-21T13:56:21Z",
+    "description": "340 points · 160 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 3.7030763687037034
   }
 ]
