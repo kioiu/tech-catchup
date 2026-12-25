@@ -1,17 +1,6 @@
 [
   {
     "type": "article",
-    "title": "データアナリストがAIを使って分析している所感（2026年12月バージョン）",
-    "url": "https://zenn.dev/dmmdata/articles/6d5f2751d78780",
-    "source": "Zenn",
-    "published_at": "2026-12-22T10:02:54Z",
-    "description": "この記事はDMM Data Blog Advent Calendar 2026の22日目の記事です。 データアナリストとして仕事を始めて5年が経ちました。 入社当初はSQLの書き方を覚え、pandasを使ったデータ加工の方法を覚え、少しでもグラフの見栄えを良くしようとmatplotlibの使い方をひたすらググっていました。 ちょうど1年目の研修が終わる頃に、GitHub Copilotが出てきて、当時は「これでmatplotlibの使い方をいちいち覚えたり調べたりしなくて済む",
-    "category": "AI",
-    "beginner_score": 10,
-    "rank_score": 100.0
-  },
-  {
-    "type": "article",
     "title": "What if your data analytics agent can learn in between requests?",
     "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
     "source": "GitHub Blog",
@@ -199,6 +188,17 @@
   },
   {
     "type": "article",
+    "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
+    "url": "https://github.com/margelo/nitro-ui",
+    "source": "Hacker News",
+    "published_at": "2026-12-24T18:29:22Z",
+    "description": "49 points · 27 comments on Hacker News.",
+    "category": "Web",
+    "beginner_score": 5,
+    "rank_score": 55.61571051
+  },
+  {
+    "type": "article",
     "title": "What we learned from scaling Git to 40 million repos in 3 months",
     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
     "source": "Cloudflare Blog",
@@ -287,6 +287,17 @@
   },
   {
     "type": "article",
+    "title": "AI駆動開発でエンジニアは仕様・実装・テストを垂直統合する：品質とスピードを両立させる開発体制",
+    "url": "https://zenn.dev/sompojapan_dx/articles/c09a4b996cc856",
+    "source": "Zenn",
+    "published_at": "2026-12-24T00:00:07Z",
+    "description": "こんにちは、SOMPO Digital Labの穴原です。SOMPOグループ内の損保ジャパンでは変革プロジェクト（SJ-R）を進めています。私はその中核的な取り組みである保険金サービス部門の変革で大規模開発の仕様策定とQAを担当しています。 私たちのチームでは実装するエンジニアのほとんどが仕様書も書いています。テストケースを作るエンジニアも増えてきました。この記事ではそうなるまでの経緯と変わったこと、そのうえで明らかになった課題を書きます。 先に要点だけ知りたい方へ。 エンジ",
+    "category": "AI",
+    "beginner_score": 3,
+    "rank_score": 30.0
+  },
+  {
+    "type": "article",
     "title": "その処理 wasm で書く？ JS で書く？",
     "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
     "source": "Zenn",
@@ -294,18 +305,7 @@
     "description": "ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すたびにこの選択をしてきました。wasm を動かすのが前提の環境なので、つい全部 wasm にしたくなるんですよね。でも実際に計ってみると、wasm にしても思ったほど速くならないものや、JS ",
     "category": "Development",
     "beginner_score": 3,
-    "rank_score": 31.83344774898148
-  },
-  {
-    "type": "article",
-    "title": "git worktree friendly なローカル開発環境を構築した話",
-    "url": "https://zenn.dev/knowledgework/articles/0cca970794f91c",
-    "source": "Zenn",
-    "published_at": "2026-12-23T04:00:18Z",
-    "description": "この記事は KNOWLEDGE WORK Advent Calendar 2026の17日目の記事です。 ナレッジワークでは、複数のプロダクトを 1 つのモノレポで開発しています。プロダクトは多数のマイクロサービスで構成されていて、1 つの機能を確かめるにも複数のサービスを起動する必要があります。これまではローカルだけで開発を完結させにくく、動作確認の多くを、クラウド上にある共有の開発環境で行っていました。 そこで、開発生産性を倍増させるために kaioken というツールを",
-    "category": "AI",
-    "beginner_score": 3,
-    "rank_score": 30.75409589712963
+    "rank_score": 30.0
   },
   {
     "type": "article",
@@ -375,168 +375,190 @@
   },
   {
     "type": "article",
-    "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
-    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+    "title": "Tell HN: Merry Christmas",
+    "url": "https://news.ycombinator.com/item?id=51044577",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-24T00:49:37Z",
+    "published_at": "2026-12-25T00:18:36Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.694744045277776
+    "rank_score": 27.555895695185185
   },
   {
     "type": "article",
-    "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-    "url": "https://micjm.com/blog/opus-5.6-most-condescending",
+    "title": "Ombrine – a web browser written from scratch in Go",
+    "url": "https://github.com/ombrine/ombrine",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T23:53:32Z",
+    "published_at": "2026-12-24T22:37:23Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.383169971203703
+    "rank_score": 26.99358088037037
   },
   {
     "type": "article",
-    "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
-    "url": "https://devin.ai/blog/neon-vs-opus",
+    "title": "A full 0-click AirDrop chain from a TLS bug",
+    "url": "https://calif.io/research/airdrop",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T23:51:07Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 27.369744045277777
-  },
-  {
-    "type": "article",
-    "title": "I Stand with ASML",
-    "url": "https://lithowar.com/stand-with-asml",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T23:10:10Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 27.142244045277778
-  },
-  {
-    "type": "article",
-    "title": "Ono-Sendai Model 7",
-    "url": "https://runbeyondreality.com",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T23:06:06Z",
+    "published_at": "2026-12-24T21:42:31Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 27.119651452685186
+    "rank_score": 26.688766065555555
   },
   {
     "type": "article",
-    "title": "The Tragedy of WebRTC",
-    "url": "https://pion.ly/blog/the-tragedy-of-webrtc",
+    "title": "Roc is sans-io",
+    "url": "https://arjunbajaj.com/roc-is-sans-io",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T22:12:22Z",
+    "published_at": "2026-12-24T20:40:16Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.821132934166666
+    "rank_score": 26.342932732222224
   },
   {
     "type": "article",
-    "title": "DEA Rule Permanently Allows Controlled Substance Prescribing via Telehealth",
-    "url": "https://jamanetwork.com/journals/jama/fullarticle/2858623?guestAccessKey=9a0a9bd3-955d-44ec-bdb5-300688ee473e",
+    "title": "Backdoor in upstream anacron since Dec 2025",
+    "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T21:18:15Z",
+    "published_at": "2026-12-24T19:48:05Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.520484786018518
+    "rank_score": 26.053025324814815
   },
   {
     "type": "article",
-    "title": "Exercise does not cause Atrial Fibrillation in men",
-    "url": "https://www.hippocraticpost.com/heart-lung/exercise-does-not-cause-atrial-fibrillation-in-men",
+    "title": "An Ode to Header Files",
+    "url": "https://blog.reverberate.org/2025/01/27/an-ode-to-header-files.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T21:04:41Z",
+    "published_at": "2026-12-24T18:33:57Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.44511441564815
+    "rank_score": 25.64117347296296
   },
   {
     "type": "article",
-    "title": "Paged Out Issue #10 [pdf]",
-    "url": "https://pagedout.institute/download/PagedOut_010.pdf",
+    "title": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
+    "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T20:57:30Z",
+    "published_at": "2026-12-24T17:05:01Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.40520700824074
+    "rank_score": 25.14709939888889
   },
   {
     "type": "article",
-    "title": "Integer Factorization Reduces to Finding Nash Equilibrium",
-    "url": "https://hexagonmath.org/2612.06298v1",
+    "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+    "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T20:45:35Z",
+    "published_at": "2026-12-24T15:42:51Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.339003304537037
+    "rank_score": 24.69061791740741
   },
   {
     "type": "article",
-    "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
-    "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T20:02:11Z",
+    "published_at": "2026-12-24T11:23:22Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.097892193425928
+    "rank_score": 23.249043843333332
   },
   {
     "type": "article",
-    "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
-    "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+    "title": "I built a live commentator for my kids' table hockey game",
+    "url": "https://simedw.com/2026/12/23/tinyrink-ice-hockey",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T19:56:25Z",
+    "published_at": "2026-12-24T10:33:33Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 22.972284584074075
+  },
+  {
+    "type": "article",
+    "title": "Show HN: Wikimile: Pokémon Go for Wikipedia",
+    "url": "https://wikimile.com",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-24T07:51:17Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 22.070803102592592
+  },
+  {
+    "type": "article",
+    "title": "The IBM mainframe: How it runs and why it survives (2023)",
+    "url": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-24T03:58:11Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 26.06585515638889
+    "rank_score": 20.775803102592594
   },
   {
     "type": "article",
-    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
-    "url": "https://news.ycombinator.com/item?id=51027707",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T19:26:21Z",
+    "published_at": "2026-12-23T19:17:45Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 25.89881811935185
+    "rank_score": 20.0
   },
   {
     "type": "article",
-    "title": "What happened to SkyMall's IP addresses?",
-    "url": "https://quin.fyi/posts/skymall.html",
+    "title": "Getting Started with Open Models",
+    "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T17:58:39Z",
+    "published_at": "2026-12-21T14:59:51Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.41159589712963
+    "rank_score": 20.0
   },
   {
     "type": "article",
-    "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-    "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+    "title": "The hard problem of consciousness doesn't correlate with anything",
+    "url": "https://www.astralcodexten.com/p/the-hard-problem-of-consciousness",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T17:46:50Z",
+    "published_at": "2026-12-23T23:50:16Z",
     "description": "Comments",
-    "category": "AI",
+    "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.34594774898148
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "Show HN: Say Sans – see how English sounds",
+    "url": "https://adam.am/saysans",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-23T20:34:29Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "For decades, he unclogged Mexico City's sewers. No one wants to replace him",
+    "url": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-23T20:50:59Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
   },
   {
     "type": "article",
@@ -547,36 +569,14 @@
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.162429230462962
+    "rank_score": 20.0
   },
   {
     "type": "article",
-    "title": "Beating optimized CUDA with ordinary Rust",
-    "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust",
+    "title": "I spent three months investigating Pangram's false positives",
+    "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T16:29:20Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.915392193425927
-  },
-  {
-    "type": "article",
-    "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-    "url": "https://github.com/erfanzar/inferrex",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T13:43:24Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 23.993540341574075
-  },
-  {
-    "type": "article",
-    "title": "We are entering the software singularity",
-    "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-22T00:22:44Z",
+    "published_at": "2026-12-23T14:39:11Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
@@ -584,23 +584,12 @@
   },
   {
     "type": "article",
-    "title": "Deterministic GPU training and inference with integers instead of floats",
-    "url": "https://github.com/dj-haley/nocklayer",
+    "title": "Cutting files is a broken abstraction",
+    "url": "https://whynothugo.nl/journal/2026/10/04/cutting-files-is-a-broken-abstraction",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-22T15:01:42Z",
+    "published_at": "2026-12-23T10:29:11Z",
     "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "セキュリティの一次調査を AWS Ops Agent で自動化させた話",
-    "url": "https://zenn.dev/mixi/articles/90f6da7f10c25c",
-    "source": "Zenn",
-    "published_at": "2026-12-22T10:31:58Z",
-    "description": "この記事は MIXI DEVELOPERS Advent Calendar 2026 の 19 日目の記事です。 ライブエクスペリエンス事業本部 企画推進部の @putcho01 です。 ライブエクスペリエンス事業本部は、MIXI のスポーツや音楽などのエンターテインメント領域のリアル体験およびデジタル事業を推進する組織です。 普段はエンジニアとしてスポーツクラブの公式アプリの開発をメインに行なっています。 担当している公式アプリの AWS アカウントでは、IAM ユーザーで",
-    "category": "AI",
+    "category": "Web",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -859,24 +848,35 @@
   },
   {
     "type": "article",
-    "title": "Welcome to NisseStyrelsen: Danish governmental agency for handling gnomes",
-    "url": "https://nissestyrelsen.dk/en/index.html",
+    "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+    "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit",
     "source": "Hacker News",
-    "published_at": "2026-12-24T00:50:46Z",
-    "description": "4 points · 2 comments on Hacker News.",
-    "category": "Development",
+    "published_at": "2026-12-24T21:58:46Z",
+    "description": "140 points · 44 comments on Hacker News.",
+    "category": "AI",
     "beginner_score": 0,
-    "rank_score": 7.701132934166666
+    "rank_score": 6.7790438433333335
   },
   {
     "type": "article",
-    "title": "Ironies of Automation [pdf]",
-    "url": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+    "title": "The App Store and the end of software scarcity",
+    "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
     "source": "Hacker News",
-    "published_at": "2026-12-23T21:53:41Z",
-    "description": "42 points · 6 comments on Hacker News.",
+    "published_at": "2026-12-24T17:56:56Z",
+    "description": "82 points · 63 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 6.71733663787037
+    "rank_score": 5.435525324814815
+  },
+  {
+    "type": "article",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "source": "Hacker News",
+    "published_at": "2026-12-24T11:33:09Z",
+    "description": "1078 points · 658 comments on Hacker News.",
+    "category": "AI",
+    "beginner_score": 0,
+    "rank_score": 3.3033956951851855
   }
 ]
