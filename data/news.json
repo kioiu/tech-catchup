@@ -188,17 +188,6 @@
   },
   {
     "type": "article",
-    "title": "Project Skymetal: Incrementally Porting Bazel from Java to Rust",
-    "url": "https://github.com/bazelbuild/bazel/issues/32824",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-25T19:02:26Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 5,
-    "rank_score": 50.0
-  },
-  {
-    "type": "article",
     "title": "What we learned from scaling Git to 40 million repos in 3 months",
     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
     "source": "Cloudflare Blog",
@@ -218,6 +207,28 @@
     "category": "AI",
     "beginner_score": 5,
     "rank_score": 50.0
+  },
+  {
+    "type": "article",
+    "title": "M4 Max on Linux: up to 2.8× the battery life",
+    "url": "https://axxzywastaken.github.io/aurora-feed",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-28T00:56:44Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 4,
+    "rank_score": 47.80539319601852
+  },
+  {
+    "type": "article",
+    "title": "Asahi Linux Progress Linux 7.4",
+    "url": "https://asahilinux.org/2026/12/progress-report-7-4",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T10:13:54Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 4,
+    "rank_score": 42.90076356638889
   },
   {
     "type": "article",
@@ -287,17 +298,6 @@
   },
   {
     "type": "article",
-    "title": "その処理 wasm で書く？ JS で書く？",
-    "url": "https://zenn.dev/progate/articles/when-to-use-wasm",
-    "source": "Zenn",
-    "published_at": "2026-12-23T07:14:35Z",
-    "description": "ブラウザーで動くものを作っていると、ある処理を wasm で書くか JS で書くか、判断に迷う場面があります。 Progate では演習環境をブラウザーの中だけで動かしていて、git や Node.js もブラウザーの上で動かしています。 そのため wasm を使う場面が多く、何かを足すたびにこの選択をしてきました。wasm を動かすのが前提の環境なので、つい全部 wasm にしたくなるんですよね。でも実際に計ってみると、wasm にしても思ったほど速くならないものや、JS ",
-    "category": "Development",
-    "beginner_score": 3,
-    "rank_score": 30.0
-  },
-  {
-    "type": "article",
     "title": "本当にあなたのアプリケーションに DPoP 認証方式は必要ですか？",
     "url": "https://zenn.dev/yumemi_inc/articles/do-you-really-need-dpop",
     "source": "Zenn",
@@ -342,135 +342,212 @@
   },
   {
     "type": "article",
-    "title": "The Art of the Holzhausen",
-    "url": "https://slate.com/life/2026/01/holzhausen-woodpile-stack-house-german-scandinavian.html",
+    "title": "Ask HN: What are you building in your Christmas holidays?",
+    "url": "https://news.ycombinator.com/item?id=51080177",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T23:19:56Z",
+    "published_at": "2026-12-28T01:14:56Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.447151756851852
+    "rank_score": 27.90650430712963
   },
   {
     "type": "article",
-    "title": "Reflections on Gandhi (1949)",
-    "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/reflections-on-gandhi",
+    "title": "Anthropic Employee: Claude 'Should Be Allowed to Kill in Some Circumstances'",
+    "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T21:38:21Z",
+    "published_at": "2026-12-28T01:04:18Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.882799905
+    "rank_score": 27.847430233055555
   },
   {
     "type": "article",
-    "title": "Is buffer overflow detection already clean in Qwen3-32B?",
-    "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+    "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+    "url": "https://status.ansible.community",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T21:18:28Z",
+    "published_at": "2026-12-28T00:46:43Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.772336942037036
+    "rank_score": 27.74974504787037
   },
   {
     "type": "article",
-    "title": "UK Pirate Radio – Archive of British pirate radio stations",
-    "url": "https://ukpirateradio.co.uk",
+    "title": "P-256, Workhorse Elliptic Curve, Dies at 29",
+    "url": "https://int08h.com/post/p-256-obituary",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T20:44:20Z",
+    "published_at": "2026-12-28T00:43:51Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.582707312407408
+    "rank_score": 27.733819121944446
   },
   {
     "type": "article",
-    "title": "C/C++: Faster Than Light Compiler",
-    "url": "https://rysana.com/ftlc",
+    "title": "Open Source Is Broken",
+    "url": "https://kerrick.blog/articles/2026/open-source-is-broken",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T20:23:20Z",
+    "published_at": "2026-12-28T00:25:12Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.46604064574074
+    "rank_score": 27.630208010833332
   },
   {
     "type": "article",
-    "title": "Proxmox VE flaw lets container console users run commands as root on the host",
-    "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+    "title": "Running neural nets in Super Mario Bros. via arbitrary code execution",
+    "url": "https://echo.ls/smb1-ace",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T17:35:31Z",
+    "published_at": "2026-12-28T00:21:13Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 27.608078381203704
+  },
+  {
+    "type": "article",
+    "title": "AI in 2050: Three obsessions and a utopia",
+    "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-28T00:19:36Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 25.533725830925928
+    "rank_score": 27.599096899722223
   },
   {
     "type": "article",
-    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "title": "Everything Wrong With Anubis's default configuration",
+    "url": "https://hackerdude.tech/vault/Anubis",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T16:19:19Z",
+    "published_at": "2026-12-27T21:31:43Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 26.666411714537038
+  },
+  {
+    "type": "article",
+    "title": "Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual",
+    "url": "https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T19:02:55Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.83974504787037
+  },
+  {
+    "type": "article",
+    "title": "New stool test detects 90% of colorectal cancer cases",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T18:46:34Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.748911714537037
+  },
+  {
+    "type": "article",
+    "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+    "url": "http://chunkofcoal.com/posts/gpu-json",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T16:51:00Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.1068746775
+  },
+  {
+    "type": "article",
+    "title": "Model_Citizens: 40th Chaos Communication Congress",
+    "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T15:05:27Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.52048578861111
+  },
+  {
+    "type": "article",
+    "title": "Pulling up the ladder, locking down the future",
+    "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T15:02:38Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.504837640462963
+  },
+  {
+    "type": "article",
+    "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+    "url": "https://tinyapps.org",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T13:45:12Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.07465245527778
+  },
+  {
+    "type": "article",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-27T13:29:24Z",
     "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
-    "rank_score": 25.110392497592592
+    "rank_score": 23.9868746775
   },
   {
     "type": "article",
-    "title": "Tell HN: Everyone is building something and no one is using anything",
-    "url": "https://news.ycombinator.com/item?id=51061881",
+    "title": "New Collision Attacks on SHA-512",
+    "url": "https://eprint.iacr.org/2026/3595",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T15:10:46Z",
+    "published_at": "2026-12-27T11:10:56Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 24.72955916425926
+    "rank_score": 23.21761541824074
   },
   {
     "type": "article",
-    "title": "The bitter lesson of biology: Compute doesn’t always win",
-    "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
+    "title": "ping はもう setuid されていないし、raw socket も使ってない",
+    "url": "https://zenn.dev/kariya_mitsuru/articles/7c3e9a51d0b264",
+    "source": "Zenn",
+    "published_at": "2026-12-27T07:43:48Z",
+    "description": "ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、ある時 AlmaLinux の ping にはどちらも付いていないことに気付いて",
+    "category": "Development",
+    "beginner_score": 2,
+    "rank_score": 22.0668746775
+  },
+  {
+    "type": "article",
+    "title": "Everything I know about arithmetic tensor geometry",
+    "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T14:51:39Z",
+    "published_at": "2026-12-25T02:05:02Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 24.623355460555555
+    "rank_score": 20.0
   },
   {
     "type": "article",
-    "title": "We are investigating a security incident affecting the Gem platform",
-    "url": "https://status.gem.com",
-    "source": "Hacker News",
-    "published_at": "2026-12-26T14:28:07Z",
-    "description": "107 points · 72 comments on Hacker News.",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 24.492614719814814
-  },
-  {
-    "type": "article",
-    "title": "Simpler, Faster, Alternative to Nix",
-    "url": "https://namios.dev",
+    "title": "Frequency Modulation Synthesis",
+    "url": "https://blog.spencersalazar.com/archive/frequency-modulation-synthesis",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T13:08:10Z",
+    "published_at": "2026-12-24T21:23:17Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 24.04844805314815
-  },
-  {
-    "type": "article",
-    "title": "London's facial recognition cameras blur the lines between security and privacy",
-    "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr",
-    "source": "Hacker News",
-    "published_at": "2026-12-26T11:10:31Z",
-    "description": "124 points · 146 comments on Hacker News.",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 23.39483694203704
+    "rank_score": 20.0
   },
   {
     "type": "article",
@@ -479,105 +556,6 @@
     "source": "Zenn",
     "published_at": "2026-12-26T08:05:24Z",
     "description": "こんにちは。特撮熱が爆上がり中のbun913と申します。 私は以前 SDET（Software Development Engineer in Test）として仕事をしていて、今は QA エンジニアとして活動しています。その前は AWS エンジニアやソリューションアーキテクトなど、いろんなことをしてきました。 私は以前より、ISTQB という国際的なテスト資格の取得をしておりまして、以前はこのような試験を受けていました。 この記事にも書いていますが、自分の衝動に従って、なんか",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 22.366411016111112
-  },
-  {
-    "type": "article",
-    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T06:21:09Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 21.787244349444446
-  },
-  {
-    "type": "article",
-    "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-    "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T06:07:48Z",
-    "description": "Comments",
-    "category": "AI",
-    "beginner_score": 2,
-    "rank_score": 21.71307768277778
-  },
-  {
-    "type": "article",
-    "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-    "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-26T00:31:37Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "We Built the Saturn V",
-    "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-24T02:53:05Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Roughly Here: Finds where you are from network delay alone",
-    "url": "https://roughlyhere.com",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-25T20:55:43Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Scheme Index (R7RS Large and SRFIs)",
-    "url": "https://scheme-index.aartaka.me/r7rs_all.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-25T04:02:39Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "Midnight in Hanoi",
-    "url": "https://vincecoppola.substack.com/p/midnight-in-hanoi",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-23T16:02:12Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "HORNET: High-Speed Onion Routing at the Network Layer (2016)",
-    "url": "https://arxiv.org/abs/1507.05724",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-25T22:33:15Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "CosyAI: Cooperative Self-Hosting",
-    "url": "https://cosyai.org/cooperative-self-hosting",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-25T19:23:56Z",
-    "description": "Comments",
     "category": "AI",
     "beginner_score": 2,
     "rank_score": 20.0
@@ -837,46 +815,68 @@
   },
   {
     "type": "article",
-    "title": "Show HN: WholeChip – Swift Metal 4.1 FP8 training (2.1–2.4× MLX) & M6 probes",
-    "url": "https://github.com/RavenscarAI/WholeChip",
+    "title": "Record Labels Tried to Walk Away from Grande Piracy Lawsuit, Now They Must Pay",
+    "url": "https://torrentfreak.com/record-labels-tried-to-walk-away-from-grande-piracy-lawsuit-now-they-must-pay",
     "source": "Hacker News",
-    "published_at": "2026-12-26T21:03:07Z",
-    "description": "17 points · 4 comments on Hacker News.",
+    "published_at": "2026-12-25T20:38:25Z",
+    "description": "20 points · 0 comments on Hacker News.",
+    "category": "Cloud",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "Night Pool Anime Water Simulator",
+    "url": "https://scenes.eddietree.xyz/night-pool",
+    "source": "Hacker News",
+    "published_at": "2026-12-28T01:02:30Z",
+    "description": "4 points · 0 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 7.837430233055556
+  },
+  {
+    "type": "article",
+    "title": "Yes, P-256 is probably cooked",
+    "url": "https://int08h.com/post/how-cooked-are-your-keys",
+    "source": "Hacker News",
+    "published_at": "2026-12-28T00:44:18Z",
+    "description": "5 points · 1 comments on Hacker News.",
+    "category": "Other",
+    "beginner_score": 0,
+    "rank_score": 7.736319121944445
+  },
+  {
+    "type": "article",
+    "title": "AI debt insurance cost surges to record level",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "source": "Hacker News",
+    "published_at": "2026-12-27T19:28:49Z",
+    "description": "176 points · 107 comments on Hacker News.",
     "category": "AI",
     "beginner_score": 0,
-    "rank_score": 6.687059164259259
+    "rank_score": 5.983633936759259
   },
   {
     "type": "article",
-    "title": "My blog does not have DNSSEC any more",
-    "url": "https://www.ralfj.de/blog/2026/12/22/dnssec.html",
+    "title": "Jucheware: The Everyday Software of North Korean IT Workers [video]",
+    "url": "https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers",
     "source": "Hacker News",
-    "published_at": "2026-12-26T16:48:44Z",
-    "description": "75 points · 47 comments on Hacker News.",
+    "published_at": "2026-12-27T16:16:26Z",
+    "description": "79 points · 10 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 5.273818423518518
+    "rank_score": 4.914837640462963
   },
   {
     "type": "article",
-    "title": "If using Opus 5.6, check your projects and skills with a different provider",
-    "url": "https://www.reddit.com/r/claude/comments/1ytw0ew/warning_if_you_have_been_using_opus_56_check_your",
+    "title": "He was one of the world’s most wanted men, so he bought a west African country",
+    "url": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
     "source": "Hacker News",
-    "published_at": "2026-12-26T15:33:02Z",
-    "description": "511 points · 257 comments on Hacker News.",
+    "published_at": "2026-12-27T10:48:46Z",
+    "description": "305 points · 160 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 4.853262867962963
-  },
-  {
-    "type": "article",
-    "title": "Logic Theorist",
-    "url": "https://en.wikipedia.org/wiki/Logic_Theorist",
-    "source": "Hacker News",
-    "published_at": "2026-12-26T10:52:03Z",
-    "description": "87 points · 5 comments on Hacker News.",
-    "category": "Other",
-    "beginner_score": 0,
-    "rank_score": 3.2922443494444447
+    "rank_score": 3.094467270092592
   }
 ]
