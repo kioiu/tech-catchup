@@ -8,7 +8,7 @@
     "description": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. \n The post  Niels Provos on bcrypt, honeypots, AI agents, an",
     "category": "AI",
     "beginner_score": 10,
-    "rank_score": 104.63204287768518
+    "rank_score": 100.0
   },
   {
     "type": "article",
@@ -78,17 +78,6 @@
   },
   {
     "type": "article",
-    "title": "Update on the May 2026 GitHub security incident",
-    "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident",
-    "source": "GitHub Blog",
-    "published_at": "2026-12-10T22:01:44Z",
-    "description": "We have completed our review of this incident. In this post, we’re sharing the root cause, impact, and what we’re changing. \n The post  Update on the May 2026 GitHub security incident  appeared first on  The GitHub Blog .",
-    "category": "Security",
-    "beginner_score": 10,
-    "rank_score": 100.0
-  },
-  {
-    "type": "article",
     "title": "A beginner-friendly guide to view transitions in CSS",
     "url": "https://developer.mozilla.org/en-US/blog/view-transitions-beginner-guide",
     "source": "MDN",
@@ -97,6 +86,17 @@
     "category": "Web",
     "beginner_score": 10,
     "rank_score": 100.0
+  },
+  {
+    "type": "article",
+    "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+    "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+    "source": "GitHub Blog",
+    "published_at": "2026-12-30T16:00:00Z",
+    "description": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. \n The post  Coding agents, automation, and Git under the hood: Top blog posts of 2026  appeared first on  The GitHub Blog .",
+    "category": "AI",
+    "beginner_score": 9,
+    "rank_score": 94.71109129944445
   },
   {
     "type": "article",
@@ -130,6 +130,17 @@
     "category": "Cloud",
     "beginner_score": 9,
     "rank_score": 90.0
+  },
+  {
+    "type": "article",
+    "title": "とあるプロジェクトのバックエンド開発振り返り①DB編（PostgreSQL）",
+    "url": "https://zenn.dev/ncdc/articles/6906bb70e7e41e",
+    "source": "Zenn",
+    "published_at": "2026-12-30T08:27:30Z",
+    "description": "これは数ヶ月、数年先に自分で見返すための備忘録だ。 2026年に経験したとある開発プロジェクトを技術的な観点で振り返ってみる。 よくあるバックエンドのAPIの開発だ。 今回はDB周りに焦点を当てて、振り返りや気づき、学びを書き溜めておくことにする。 PJ固有すぎる内容は書けないので、そこはご了承ください。 チームで開発するにあたって、設計や実装の基準を揃えるために、各種ガイドラインを作ることとなった。 その中で私が作ったものの1つが、PostgreSQLを前提にしたDB設計ガ",
+    "category": "Development",
+    "beginner_score": 6,
+    "rank_score": 62.197202410555555
   },
   {
     "type": "article",
@@ -177,6 +188,28 @@
   },
   {
     "type": "article",
+    "title": "How to install Anubis on SteamOS",
+    "url": "https://xeiaso.net/blog/2026/anubis-steam-deck",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T23:00:52Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 5,
+    "rank_score": 57.04923944759259
+  },
+  {
+    "type": "article",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "url": "https://www.jonathanlhuang.com/llms",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T16:38:29Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 5,
+    "rank_score": 54.92488759574074
+  },
+  {
+    "type": "article",
     "title": "What we learned from scaling Git to 40 million repos in 3 months",
     "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos",
     "source": "Cloudflare Blog",
@@ -199,36 +232,14 @@
   },
   {
     "type": "article",
-    "title": "Happy 17th Birthday to Krebsonsecurity.com",
-    "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T23:33:38Z",
-    "description": "Comments",
-    "category": "Security",
-    "beginner_score": 4,
-    "rank_score": 47.15222806287037
-  },
-  {
-    "type": "article",
-    "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
-    "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T20:17:47Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 4,
-    "rank_score": 46.064172507314815
-  },
-  {
-    "type": "article",
-    "title": "Troomi: “Military-grade security” for kids, zero-grade security in practice",
-    "url": "https://pentester.ca/blog/troomi",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T19:11:52Z",
-    "description": "Comments",
-    "category": "Security",
-    "beginner_score": 4,
-    "rank_score": 45.69796880361111
+    "title": "ARMing Java: digging into an obscure hardware JVM",
+    "url": "https://fractalfir.github.io/generated_html/jazelle.html",
+    "source": "Hacker News",
+    "published_at": "2026-12-27T17:39:29Z",
+    "description": "167 points · 55 comments on Hacker News.",
+    "category": "Development",
+    "beginner_score": 5,
+    "rank_score": 50.0
   },
   {
     "type": "article",
@@ -298,12 +309,23 @@
   },
   {
     "type": "article",
-    "title": "Haskellで競プロを1年ちょっとやっての雑感",
-    "url": "https://zenn.dev/ltksk/articles/3dcf2e103a7ffa",
+    "title": "LaTeX 論文のたった数文字の改行 (Runt Line) を許さない",
+    "url": "https://zenn.dev/shunk031/articles/latex-runt-line",
     "source": "Zenn",
-    "published_at": "2026-12-29T00:20:14Z",
-    "description": "Haskellで競プロに取り組んで1年ちょい、緑色になるまでやったので雑感をまとめておこうと思う。書いておかないと忘れてしまうので。 これやって緑になりました！という話ではなくHaskell実際どう？という話を書きたいと思う。 精進のログは以下。 自分はWebアプリ開発が主な仕事で、普段はTypeScriptを使っている。 型システムについて勉強していると関数型言語ではより高度な型が使えて云々という言説をよく見かける。 Haskellはそのモチベーションで学習しようと思って始",
-    "category": "Web",
+    "published_at": "2026-12-30T07:33:42Z",
+    "description": "こんにちは @shunk031 です。LaTeX で論文を書いていると、段落の最終行に 2〜3 文字だけ残ってしまうことがあります。ページ数に制限のある論文だと、たった数文字のために 1 行分の紙面を使ってしまうのはもったいないですよね。 組版では、短い単語やその一部だけが段落の最終行に残った行を runt (runt line) と呼びます。行のはみ出しを知らせる Overfull \\hbox とは異なり、通常のコンパイルでは警告されません。PDF を目視で探すのも地味に面",
+    "category": "Development",
+    "beginner_score": 3,
+    "rank_score": 31.898313521666665
+  },
+  {
+    "type": "article",
+    "title": "振る舞いを保証するテストツールの比較",
+    "url": "https://zenn.dev/muit_techblog/articles/82dab5bd68875c",
+    "source": "Zenn",
+    "published_at": "2026-12-30T00:53:30Z",
+    "description": "こんにちは。業務共通開発部の田中です。 みなさんは、Javaのテストにどのようなツールを使っていますか？ 私は前職で、テストコードを書く際にSpockを使っていました。 JavaのテストフレームワークとしてはJUnitが定番ですが、SpockにもJUnitとは異なる魅力があります。 実際に使ってみて、私はSpockには次のような良さがあると感じています。 前提条件と期待する結果を、テストコードの中で区別して書ける テストパターンを、表のように整理できる テストの前提や期待する",
+    "category": "Development",
     "beginner_score": 3,
     "rank_score": 30.0
   },
@@ -353,199 +375,210 @@
   },
   {
     "type": "article",
-    "title": "ChatGPT is not your friend",
-    "url": "http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html",
+    "title": "Computer, Please",
+    "url": "https://computerplease.dev",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-30T01:09:28Z",
+    "published_at": "2026-12-31T01:19:32Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 27.68463547027778
+    "rank_score": 27.819609817962963
   },
   {
     "type": "article",
-    "title": "Why is everyone making the same game?",
-    "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game",
+    "title": "The Most Important Question of the Post-AI Era",
+    "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T22:09:08Z",
+    "published_at": "2026-12-30T23:16:43Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 27.137295003148147
+  },
+  {
+    "type": "article",
+    "title": "NIST – Cryptographic Algorithm Transitions",
+    "url": "https://csrc.nist.gov/projects/crypto-transitions",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T22:47:32Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.682783618425926
+    "rank_score": 26.975165373518518
   },
   {
     "type": "article",
-    "title": "String operations are evil",
-    "url": "https://boppreh.com/strings",
+    "title": "Running Windows NT on a PlayStation 2",
+    "url": "https://rgsilva.com/blog/ps2-nt",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T21:29:12Z",
+    "published_at": "2026-12-30T22:37:27Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.460931766574074
+    "rank_score": 26.919146855
   },
   {
     "type": "article",
-    "title": "Ask HN: Best short but information dense books?",
-    "url": "https://news.ycombinator.com/item?id=51109767",
+    "title": "BBB(3, 3) > 10 ↑↑↑ 3",
+    "url": "https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T20:50:58Z",
+    "published_at": "2026-12-30T22:09:49Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 26.248524359166666
+    "rank_score": 26.76562833648148
   },
   {
     "type": "article",
-    "title": "A 26-year-old glibc bug that gives you root without a password",
-    "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+    "title": "Cryptography's Main-Character-Syndrome Problem",
+    "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T20:01:30Z",
+    "published_at": "2026-12-30T21:55:29Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 26.68599870685185
+  },
+  {
+    "type": "article",
+    "title": "RSS is the best social media network/platform/protocol, here's why",
+    "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T20:12:23Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.973709544351852
+    "rank_score": 26.113220929074075
   },
   {
     "type": "article",
-    "title": "We have forgotten that privacy is a means, not a goal [video]",
-    "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+    "title": "Terminal Graphics Kit",
+    "url": "https://www.tgk.dev",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T19:14:09Z",
-    "description": "Comments",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 25.710653988796295
-  },
-  {
-    "type": "article",
-    "title": "TexFont: A font that typesets LaTeX",
-    "url": "https://theblazehen.github.io/texfont",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T17:13:12Z",
+    "published_at": "2026-12-30T19:51:05Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.038709544351853
+    "rank_score": 25.994887595740742
   },
   {
     "type": "article",
-    "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-    "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+    "title": "Card skimmer hiding inside an icon as an invisible 1px image",
+    "url": "https://twitter.com/Scott_Helme/status/2138230239595503641",
     "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T17:06:32Z",
+    "published_at": "2026-12-30T18:58:40Z",
     "description": "Comments",
     "category": "Web",
     "beginner_score": 2,
-    "rank_score": 25.001672507314815
+    "rank_score": 25.703683892037038
   },
   {
     "type": "article",
-    "title": "Europe's Electricity, Live",
-    "url": "https://380kv.eu",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T16:56:17Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.94472806287037
-  },
-  {
-    "type": "article",
-    "title": "Small, quirky, needy: building language models from scratch [video]",
-    "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T16:30:26Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.80111695175926
-  },
-  {
-    "type": "article",
-    "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-    "url": "https://github.com/simeronAI/marlin",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T15:45:09Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.549542877685184
-  },
-  {
-    "type": "article",
-    "title": "The next wave of software innovation will come from removing layers",
-    "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T15:33:56Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.487228062870372
-  },
-  {
-    "type": "article",
-    "title": "1700 rave tapes uploaded to the Internet Archive",
-    "url": "https://boingboing.net/2026/12/27/1700-rave-tapes-uploaded-to-the-internet-archive.html",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T14:34:50Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 24.15889472953704
-  },
-  {
-    "type": "article",
-    "title": "Unauthorized exfiltration from a testing environment",
-    "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T14:16:35Z",
-    "description": "Comments",
-    "category": "Security",
-    "beginner_score": 2,
-    "rank_score": 24.057505840648147
-  },
-  {
-    "type": "article",
-    "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
-    "url": "https://github.com/constantterm/gln",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T11:58:22Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 23.289635470277776
-  },
-  {
-    "type": "article",
-    "title": "Building a joyful and extensive font-testing machine",
-    "url": "https://lucassifoni.info/blog/building-a-typographic-tester-station-with-elixir",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T07:39:35Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 21.85195028509259
-  },
-  {
-    "type": "article",
-    "title": "A £6 radar motion sensor that detects people through a closed door",
-    "url": "https://shkspr.mobi/blog/2026/12/feeling-the-motion-a-4-in-1-zigbee-sensor-_tze284_gnpflcoq-ts0601",
-    "source": "Hacker News (RSS)",
-    "published_at": "2026-12-29T03:36:59Z",
-    "description": "Comments",
-    "category": "Web",
-    "beginner_score": 2,
-    "rank_score": 20.504172507314816
-  },
-  {
-    "type": "article",
-    "title": "AWS WAFの国外ブロックから検索エンジンのクローラーをBot Controlで除外する",
-    "url": "https://zenn.dev/myatti/articles/155b888b556ff0",
+    "title": "AIでブラウザゲームを作ってみた。戦闘機の3Dモデル生成からCloudflareでの公開まで",
+    "url": "https://zenn.dev/fmbro0203/articles/8c7f9a3187b629",
     "source": "Zenn",
-    "published_at": "2026-12-29T00:28:32Z",
-    "description": "2026年の秋は、サイバー攻撃による個人情報の漏えいが相次ぎ、対応に追われた企業も多かったと思います。JPCERT/CCも10月に注意喚起を出し、対策の1つとして次の項目を挙げています。 サービスの利用地域が限定される場合は、アクセス元の地域を制限する 出典：直近で相次いでいる国内組織における不正アクセスに関する注意喚起（JPCERT/CC） ユーザーが日本国内に限られるサイトなら、国外からのアクセスをブロックして、不正なリクエストの絶対数を減らすのが1つの方法です。 ただ、",
-    "category": "Cloud",
+    "published_at": "2026-12-30T17:54:23Z",
+    "description": "最近、XでAIを使って作ったブラウザゲームが話題になっていました。 自分でも作るなら、最近Ace Combat8にハマっていたので、戦闘機で島の上空を飛び回り、敵機の背後を取ってミサイルを撃つゲームがいい。とはいえ、空を飛ぶだけでも、機体の3Dモデルに、海や島の描画、旋回中のカメラ制御が必要です。どこまでAIに任せられるのか、実際に作って試すことにしました。 できあがったのが、こちらの『browser combat』です。PCのブラウザから遊べます。 browser comb",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 25.34655426240741
+  },
+  {
+    "type": "article",
+    "title": "Down the USB-C rabbit hole",
+    "url": "https://chuck.is/usb-c",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T17:21:28Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 25.163683892037035
+  },
+  {
+    "type": "article",
+    "title": "Ladybird is now available for Windows",
+    "url": "https://ladybird.org/posts/windows-alpha",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T16:50:14Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 24.99016537351852
+  },
+  {
+    "type": "article",
+    "title": "Vegetables are now half as nutritious than 60 years ago",
+    "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T16:38:42Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 24.926091299444444
+  },
+  {
+    "type": "article",
+    "title": "Shrooms.md – recreational drugs for your agent",
+    "url": "https://github.com/xraymemory/shrooms.md",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T16:34:35Z",
+    "description": "Comments",
+    "category": "AI",
+    "beginner_score": 2,
+    "rank_score": 24.903220929074074
+  },
+  {
+    "type": "article",
+    "title": "Why I love Julia",
+    "url": "https://blog.ofdisorder.de/blogs/006.html",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T09:22:20Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 22.501832040185185
+  },
+  {
+    "type": "article",
+    "title": "Show HN: Immortal Rex Chess",
+    "url": "https://trexgamestudio.com/games/immortal-rex-chess",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-30T07:42:03Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 21.944702410555557
+  },
+  {
+    "type": "article",
+    "title": "We liberated WiFi-based distance measurement on the ESP32-C3 [video]",
+    "url": "https://media.ccc.de/v/40c3-2680-how-we-liberated-wifi-based-distance-measurement-on-proprietary-hardware-esp32-c3",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-28T22:04:32Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "Omnifixo: A Different Design Approach to \"Helping Hands\" for Soldering",
+    "url": "https://www.core77.com/posts/146083/Omnifixo-A-Different-Design-Approach-to-Helping-Hands-for-Soldering",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-29T13:00:09Z",
+    "description": "Comments",
+    "category": "Web",
+    "beginner_score": 2,
+    "rank_score": 20.0
+  },
+  {
+    "type": "article",
+    "title": "The stubborn genius of Theodore Major",
+    "url": "https://www.theguardian.com/artanddesign/2026/dec/27/theodore-major-revival-wigan-forgotten-english-master",
+    "source": "Hacker News (RSS)",
+    "published_at": "2026-12-28T18:11:00Z",
+    "description": "Comments",
+    "category": "Web",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -557,17 +590,6 @@
     "published_at": "2026-12-27T07:43:48Z",
     "description": "ping と言えば setuid されたプログラムの代表格である。ICMP を送るには raw socket が必要で、raw socket を使うには特権が必要で、だから ping には setuid が付いている。そう思っていた。 いや、さすがに今は setuid じゃなくて Capability の CAP_NET_RAW を付けてるんだよね？ぐらいまでは知識をアップデートできていたのだが、ある時 AlmaLinux の ping にはどちらも付いていないことに気付いて",
     "category": "Development",
-    "beginner_score": 2,
-    "rank_score": 20.0
-  },
-  {
-    "type": "article",
-    "title": "モンスト DB の Aurora 移行奮闘記",
-    "url": "https://zenn.dev/mixi/articles/3f3206091ff47f",
-    "source": "Zenn",
-    "published_at": "2026-12-25T07:01:38Z",
-    "description": "オンプレミスで運用されていたモンストの MariaDB サーバーを、4回に分けて Aurora に移行しました データの移行及び検証には AWS DMS（FullLoad + CDC + Validation）を使い、問題があった場合の切り戻しも AWS DMS を使って準備をしました DMS に問題が発生した場合に備え、代替のデータ修正・検証方法として percona toolkit を採用し、手順を整備しました リハーサルを重ねても、本番では次のような問題が起きました オ",
-    "category": "Cloud",
     "beginner_score": 2,
     "rank_score": 20.0
   },
@@ -815,68 +837,46 @@
   },
   {
     "type": "article",
-    "title": "Oooops they did it again",
-    "url": "https://streaming.media.ccc.de/40c3/relive/d9a83535-ae20-5d7c-bef6-634fcabc78d6",
+    "title": "When models prefer what humans strongly reject: Revision in open-ended domains",
+    "url": "https://arxiv.org/abs/2612.40127",
     "source": "Hacker News",
-    "published_at": "2026-12-30T00:04:58Z",
-    "description": "19 points · 5 comments on Hacker News.",
+    "published_at": "2026-12-30T22:34:47Z",
+    "description": "97 points · 27 comments on Hacker News.",
     "category": "AI",
     "beginner_score": 0,
-    "rank_score": 7.326302136944444
+    "rank_score": 6.904332040185185
   },
   {
     "type": "article",
-    "title": "How Postgres Gets Developed",
-    "url": "https://www.snowflake.com/en/blog/engineering/how-postgres-actually-gets-built",
+    "title": "USG Follow-Up Joint Statement on Post Quantum Cryptography",
+    "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography",
     "source": "Hacker News",
-    "published_at": "2026-12-29T20:16:18Z",
-    "description": "39 points · 9 comments on Hacker News.",
+    "published_at": "2026-12-30T22:10:02Z",
+    "description": "146 points · 55 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 6.055931766574074
+    "rank_score": 6.766832040185186
   },
   {
     "type": "article",
-    "title": "5.4M Solar Panels",
-    "url": "https://tech.marksblogg.com/american-solar-farms-v3.html",
+    "title": "コスト削減のために Terraform destroy で検証環境を削除する：AI と組むときの落とし穴と分担",
+    "url": "https://zenn.dev/harieshokunin/articles/terraform-destroy-staging-teardown",
+    "source": "Zenn",
+    "published_at": "2026-12-30T18:14:03Z",
+    "description": "使われなくなった stg 環境（ECS / Aurora / CloudFront / Lambda@Edge / Auth0 / S3 など）を terraform destroy で削除しました。コマンドを打つのは人、Claude はコマンドを出して出力を読む役、と分けて進めました -refresh=false の plan では削除対象が 94 件と出ましたが、出力の途中にリージョン未設定のエラーが埋もれていて、本当は 201 件でした。Plan: の行だけでなく Er",
+    "category": "AI",
+    "beginner_score": 0,
+    "rank_score": 5.455813521666666
+  },
+  {
+    "type": "article",
+    "title": "Safety recall: Oru woodstove temperature monitors",
+    "url": "https://www.getoru.com/recall",
     "source": "Hacker News",
-    "published_at": "2026-12-29T20:13:52Z",
-    "description": "80 points · 33 comments on Hacker News.",
+    "published_at": "2026-12-30T18:06:46Z",
+    "description": "43 points · 16 comments on Hacker News.",
     "category": "Other",
     "beginner_score": 0,
-    "rank_score": 6.0424132480555555
-  },
-  {
-    "type": "article",
-    "title": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
-    "url": "https://john-leitch.github.io/win31.html",
-    "source": "Hacker News",
-    "published_at": "2026-12-29T15:16:26Z",
-    "description": "69 points · 32 comments on Hacker News.",
-    "category": "Web",
-    "beginner_score": 0,
-    "rank_score": 4.390005840648148
-  },
-  {
-    "type": "article",
-    "title": "生成AIが発展した現在に5年前の自分がタイムスリップしたときに教えたいこと",
-    "url": "https://zenn.dev/izm/articles/c3be71d879f65e",
-    "source": "Zenn",
-    "published_at": "2026-12-29T12:06:37Z",
-    "description": "やあやあ、まさか5年もタイムスリップしちゃうとは驚きますね。 でもまあ、人生何が起きるかわからないので、このメモを見ながらキャッチアップしておくといいです。 これは長くなるので詳細を省くと、自分の代わりに指示を出せばコードを書いてくれる部下が3人ついた感じが今の世の中ってことです。いや、別に僕が出世して部下が増えたわけじゃないんだけどね… それは今のPMやリードエンジニアと何が違うのかっていうと大体変わらないんだけど、大事なのはその部下は3人あわせて月10万円で雇える上に、領",
-    "category": "AI",
-    "beginner_score": 0,
-    "rank_score": 3.335468803611111
-  },
-  {
-    "type": "article",
-    "title": "2026年 AIハーネスの学びをまとめてみた",
-    "url": "https://zenn.dev/kamo_tomoki/articles/cd95c872fda4fc",
-    "source": "Zenn",
-    "published_at": "2026-12-29T12:00:05Z",
-    "description": "2026年、AI と開発しまくって学んだハーネスの知見をまとめていきます。 AGENTS.md に決まりを書いても、AI は読んだうえで破ることがあります。 こちらは決まりのつもりでも、AI にとってはお願い程度です。 そこで、お願いをやめて hooks で止めることにしました。 公式ドキュメントも、決まりを確実に守らせたいなら hook を勧めています。 強調しても守られない決まりは、hook に移すサインです。 Codex にも hooks があります。 ただし公式ドキュ",
-    "category": "AI",
-    "beginner_score": 0,
-    "rank_score": 3.2991725073148146
+    "rank_score": 5.415350558703704
   }
 ]
